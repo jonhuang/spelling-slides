@@ -104,6 +104,21 @@
     return variants.map((v) => diffGuess(guess, v)).sort((x, y) => score(x) - score(y))[0]
   }
 
+  // While typing, align the guess to the best-fitting prefix of the answer so
+  // letters aren't matched against the end of the word that hasn't been typed yet.
+  function liveDiff(guess, word) {
+    const variants = [word, ...(ALSO_ACCEPT[word.toLowerCase()] ?? [])]
+    const score = (ops) => ops.filter((o) => o.kind !== 'ok').length
+    let best = null
+    for (const v of variants) {
+      for (let k = 0; k <= v.length; k++) {
+        const ops = diffGuess(guess, v.slice(0, k))
+        if (!best || score(ops) < score(best)) best = ops
+      }
+    }
+    return best
+  }
+
   const pickCard = (w) => w.cards[Math.floor(Math.random() * w.cards.length)]
 
   function startWord(w) {
@@ -192,7 +207,7 @@
   // Live marking of the typed letters; letters not typed yet aren't shown as missing.
   const live = $derived.by(() => {
     if (!current || misses < 1) return []
-    const ops = bestDiff(guess, current.word)
+    const ops = liveDiff(guess, current.word)
     while (ops.length && ops.at(-1).kind === 'missing') ops.pop()
     return ops
   })
