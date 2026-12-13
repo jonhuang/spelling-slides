@@ -2123,6 +2123,181 @@
     ]
   },
   {
+    "n": 147,
+    "word": "iridium",
+    "grade": 6,
+    "accept": [
+      "iridium"
+    ],
+    "forms": [
+      "iridium"
+    ],
+    "pos": "noun",
+    "definition": "a silver-white hard brittle very heavy metallic element that is used especially in hardening platinum for alloys suitable for surgical instruments and jewelry.",
+    "example": "The jeweler told Annette that her platinum earrings contained _____.",
+    "exampleFull": "The jeweler told Annette that her platinum earrings contained iridium.",
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "\"It's theorized that all the iridium in our world comes from meteorites...\"\n—Maru",
+        "card": {
+          "name": "Big Score",
+          "set": "Secret Lair Drop",
+          "image": "https://cards.scryfall.io/normal/front/f/5/f5db8199-22d8-4721-b62b-245ec5e2907a.jpg?1794144566",
+          "layout": "normal",
+          "setType": "box"
+        }
+      }
+    ]
+  },
+  {
+    "n": 148,
+    "word": "cemetery",
+    "grade": 6,
+    "accept": [
+      "cemetery"
+    ],
+    "forms": [
+      "cemetery"
+    ],
+    "pos": "noun",
+    "definition": "any burial ground, typically a large one : a graveyard.",
+    "example": "Stan got the creeps whenever he walked through the _____ on his way to Bruno’s house.",
+    "exampleFull": "Stan got the creeps whenever he walked through the cemetery on his way to Bruno’s house.",
+    "cards": [
+      {
+        "match": "name",
+        "text": "Cemetery Puca",
+        "card": {
+          "name": "Cemetery Puca",
+          "set": "Shadowmoor",
+          "image": "https://cards.scryfall.io/normal/front/e/e/eec3b06b-d8c5-459c-aae5-3e51059cfdf1.jpg?1783942733",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Cemetery Gate",
+        "card": {
+          "name": "Cemetery Gate",
+          "set": "Homelands",
+          "image": "https://cards.scryfall.io/normal/front/0/c/0c6f0614-06dc-4bd2-b8b9-d951ae27db21.jpg?1783947292",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Cemetery Reaper",
+        "card": {
+          "name": "Cemetery Reaper",
+          "set": "Midnight Hunt Commander",
+          "image": "https://cards.scryfall.io/normal/front/9/0/9008e94a-cfec-473f-ae75-57586e45098d.jpg?1783925343",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ]
+  },
+  {
+    "n": 149,
+    "word": "rendezvous",
+    "grade": 6,
+    "accept": [
+      "rendezvous"
+    ],
+    "forms": [
+      "rendezvous"
+    ],
+    "pos": "noun",
+    "definition": "a meeting at an appointed place and time.",
+    "example": "The astronauts completed a _____ with the orbiting space station.",
+    "exampleFull": "The astronauts completed a rendezvous with the orbiting space station.",
+    "cards": [
+      {
+        "match": "name",
+        "text": "Secret Rendezvous",
+        "card": {
+          "name": "Secret Rendezvous",
+          "set": "Secrets of Strixhaven Commander",
+          "image": "https://cards.scryfall.io/normal/front/9/b/9be712b3-14ed-4a73-b3d3-5b76b2c5db64.jpg?1783903802",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Romantic Rendezvous",
+        "card": {
+          "name": "Romantic Rendezvous",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/e/d/ede080dd-7df6-474b-b481-de842fec3139.jpg?1783903008",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Joined Researchers // Secret Rendezvous",
+        "card": {
+          "name": "Joined Researchers // Secret Rendezvous",
+          "set": "Secrets of Strixhaven",
+          "image": "https://cards.scryfall.io/normal/front/1/e/1ebaafe0-3a9a-424c-8698-d26e7be45343.jpg?1783903702",
+          "layout": "prepare",
+          "setType": "expansion"
+        }
+      }
+    ]
+  },
+  {
+    "n": 150,
+    "word": "dachshund",
+    "grade": 6,
+    "accept": [
+      "dachshund"
+    ],
+    "forms": [
+      "dachshund"
+    ],
+    "pos": "noun",
+    "definition": "a small dog of a breed of German origin having long drooping ears and the legs short in comparison with the body length.",
+    "example": "Chloe has a brown _____ named Oscar.",
+    "exampleFull": "Chloe has a brown dachshund named Oscar.",
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Loyal Warhound",
+          "set": "Adventures in the Forgotten Realms",
+          "image": "https://cards.scryfall.io/normal/front/f/4/f408c5e4-e18d-4e4d-959a-f41df4c3019c.jpg?1783926530",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Hound of the Farbogs",
+          "set": "Shadows over Innistrad",
+          "image": "https://cards.scryfall.io/normal/front/0/f/0fc37615-ef72-4176-9e94-080e56af1d8a.jpg?1783937775",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Ferocious Pup",
+          "set": "Core Set 2020",
+          "image": "https://cards.scryfall.io/normal/front/2/3/2354cb24-5c70-4aaa-8636-46866f0950c1.jpg?1783932968",
+          "layout": "normal",
+          "setType": "core"
+        }
+      }
+    ]
+  },
+  {
     "n": 151,
     "word": "newt",
     "grade": 7,

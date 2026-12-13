@@ -20,6 +20,7 @@ const THEMED = {
   fascism: ['Propaganda', 'Authority of the Consuls', 'Oppressive Rays'],
   piteously: ['Mournful Zombie', 'Weeping Angel', 'Wail of the Nim'],
   elliptical: ['Orbital Plunge', 'Comet Storm', 'Celestial Colonnade'],
+  dachshund: ['Loyal Warhound', 'Hound of the Farbogs', 'Ferocious Pup'],
   wallowing: ['Quicksand', 'Mud Slick', 'Mire Boa'],
   panoramic: ['Panoptic Mirror', 'Horizon Canopy', 'Scrying Sheets'],
   lemmings: ['Pack Rat', 'Relentless Rats', 'Rat Colony'],

@@ -698,6 +698,66 @@
     "exampleFull": "Johannes Kepler figured out the mathematical formulas that describe the elliptical orbits of the planets in our solar system."
   },
   {
+    "n": 147,
+    "word": "iridium",
+    "grade": 6,
+    "accept": [
+      "iridium"
+    ],
+    "forms": [
+      "iridium"
+    ],
+    "pos": "noun",
+    "definition": "a silver-white hard brittle very heavy metallic element that is used especially in hardening platinum for alloys suitable for surgical instruments and jewelry.",
+    "example": "The jeweler told Annette that her platinum earrings contained _____.",
+    "exampleFull": "The jeweler told Annette that her platinum earrings contained iridium."
+  },
+  {
+    "n": 148,
+    "word": "cemetery",
+    "grade": 6,
+    "accept": [
+      "cemetery"
+    ],
+    "forms": [
+      "cemetery"
+    ],
+    "pos": "noun",
+    "definition": "any burial ground, typically a large one : a graveyard.",
+    "example": "Stan got the creeps whenever he walked through the _____ on his way to Bruno’s house.",
+    "exampleFull": "Stan got the creeps whenever he walked through the cemetery on his way to Bruno’s house."
+  },
+  {
+    "n": 149,
+    "word": "rendezvous",
+    "grade": 6,
+    "accept": [
+      "rendezvous"
+    ],
+    "forms": [
+      "rendezvous"
+    ],
+    "pos": "noun",
+    "definition": "a meeting at an appointed place and time.",
+    "example": "The astronauts completed a _____ with the orbiting space station.",
+    "exampleFull": "The astronauts completed a rendezvous with the orbiting space station."
+  },
+  {
+    "n": 150,
+    "word": "dachshund",
+    "grade": 6,
+    "accept": [
+      "dachshund"
+    ],
+    "forms": [
+      "dachshund"
+    ],
+    "pos": "noun",
+    "definition": "a small dog of a breed of German origin having long drooping ears and the legs short in comparison with the body length.",
+    "example": "Chloe has a brown _____ named Oscar.",
+    "exampleFull": "Chloe has a brown dachshund named Oscar."
+  },
+  {
     "n": 151,
     "word": "newt",
     "grade": 7,
