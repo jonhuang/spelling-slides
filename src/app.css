@@ -1,0 +1,10 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
+  color: #f1f2f8;
+  background: #12141f;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}

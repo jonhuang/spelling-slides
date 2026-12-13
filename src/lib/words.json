@@ -1,0 +1,1942 @@
+[
+  {
+    "word": "Halloween",
+    "grade": 5,
+    "forms": [
+      "Halloween"
+    ],
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "\"This year I decided to really get into the spirit of Halloween. It may have been the costliest decision I've ever made.\"",
+        "card": {
+          "name": "Reaper King",
+          "set": "Secret Lair Drop",
+          "image": "https://cards.scryfall.io/normal/front/e/9/e960ff2c-1863-40cb-9ebf-49e2ea5480dc.jpg?1783905168",
+          "layout": "normal",
+          "setType": "box"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "\"Happy Halloween, Spider-Man!\"\n—Green Goblin, Norman Osborn",
+        "card": {
+          "name": "Pumpkin Bombardment",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/b/6/b64074c0-5fa5-4d6c-b3ef-9a9f69ca385c.jpg?1783903004",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "the evening of October 31 observed especially by displaying jack-o’-lanterns, dressing up in disguise, and trick-or-treating in the evening.",
+    "example": "Unable to decide between dressing up as Batman or Superman for _____, Lucas eventually decided to wear both costumes and call himself “Super Bat.”",
+    "exampleFull": "Unable to decide between dressing up as Batman or Superman for Halloween, Lucas eventually decided to wear both costumes and call himself “Super Bat.”"
+  },
+  {
+    "word": "compromise",
+    "grade": 5,
+    "forms": [
+      "compromise"
+    ],
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "\"Truth without compromise. Thought without error. All things for the betterment of the whole.\"",
+        "card": {
+          "name": "Hyperion, Supreme Hero",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/1/6/1604acc8-0d54-42bb-ac4b-399987a6b554.jpg?1783903083",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "\"Scores will die in the name of peace. That is what you call compromise?\"\n—Gideon Jura, to Aurelia",
+        "card": {
+          "name": "Renounce the Guilds",
+          "set": "Dragon's Maze",
+          "image": "https://cards.scryfall.io/normal/front/b/c/bc9acc14-24e0-4c03-a09a-2afee351f2cc.jpg?1783940045",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "\"Procedural misstep: provocation of geists for the purpose of yielding more energy can compromise containment units. Next action: clean up mess.\"\n—Laboratory notes",
+        "card": {
+          "name": "Mercurial Geists",
+          "set": "Eldritch Moon",
+          "image": "https://cards.scryfall.io/normal/front/8/a/8ab14779-7e79-449c-9a47-6ba219d0dbc5.jpg?1783937428",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "verb",
+    "definition": "to come to a settlement or agreement by mutual concession.",
+    "example": "Although Talia wanted pineapple on the pizza and Sebastian wanted green olives, they were able to _____ and order plain cheese.",
+    "exampleFull": "Although Talia wanted pineapple on the pizza and Sebastian wanted green olives, they were able to compromise and order plain cheese."
+  },
+  {
+    "word": "Japanese",
+    "grade": 5,
+    "forms": [
+      "Japanese"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Isamaru, Hound of Konda",
+          "set": "Jumpstart",
+          "image": "https://cards.scryfall.io/normal/front/6/a/6afead32-3542-44c4-82d6-b6a81beb9f90.jpg?1783930470",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Eiganjo, Seat of the Empire",
+          "set": "Kamigawa: Neon Dynasty",
+          "image": "https://cards.scryfall.io/normal/front/c/3/c375a022-5b57-496d-a802-e4ea8376e9e4.jpg?1783923818",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Konda, Lord of Eiganjo",
+          "set": "Champions of Kamigawa",
+          "image": "https://cards.scryfall.io/normal/front/5/e/5edab171-94b9-4e5e-ab61-bd8c6c8cfc38.jpg?1783944335",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "adjective",
+    "definition": "of, relating to or characteristic of a country in eastern Asia comprising Honshu, Hokkaido, Kyushu, Shikoku, and other islands in the western Pacific.",
+    "example": "Laine is especially fond of _____ food, so it’s no surprise that she orders sushi every chance she gets.",
+    "exampleFull": "Laine is especially fond of Japanese food, so it’s no surprise that she orders sushi every chance she gets."
+  },
+  {
+    "word": "bifocals",
+    "grade": 5,
+    "forms": [
+      "bifocals",
+      "bifocal"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Glasses of Urza",
+          "set": "Masters Edition IV",
+          "image": "https://cards.scryfall.io/normal/front/4/b/4bd9f45f-30b3-4bff-9fd3-9a71137ac741.jpg?1783941414",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Lens of Clarity",
+          "set": "Khans of Tarkir",
+          "image": "https://cards.scryfall.io/normal/front/3/c/3c82e2b8-f0f6-44da-83ee-8a671344ac62.jpg?1783939048",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Farsight Mask",
+          "set": "Planechase Anthology",
+          "image": "https://cards.scryfall.io/normal/front/4/8/48bde648-810a-4859-bbdd-265e932e1f7f.jpg?1783936816",
+          "layout": "normal",
+          "setType": "planechase"
+        }
+      }
+    ],
+    "pos": "plural noun",
+    "definition": "eyeglasses with lenses having one part that corrects for near vision and one for distant vision.",
+    "example": "Lizzie’s grandma got a pair of _____ because she was having trouble reading both up close and far away.",
+    "exampleFull": "Lizzie’s grandma got a pair of bifocals because she was having trouble reading both up close and far away."
+  },
+  {
+    "word": "chisel",
+    "grade": 5,
+    "forms": [
+      "chisel"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Life Chisel",
+        "card": {
+          "name": "Life Chisel",
+          "set": "Legends",
+          "image": "https://cards.scryfall.io/normal/front/5/0/50052f9a-d667-4a96-a9b1-b4169ee495e6.jpg?1783948027",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Dream Chisel",
+        "card": {
+          "name": "Dream Chisel",
+          "set": "Onslaught",
+          "image": "https://cards.scryfall.io/normal/front/e/8/e89610e9-f1d3-4332-901a-2598bf01d61d.jpg?1783945031",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a tool consisting of a metal bar with a sharpened edge at one end used for working on the surface of various materials by chipping, carving, or other cutting action and often driven by a mallet.",
+    "example": "With _____ and mallet, Fred started shaping the block of wood into a toy.",
+    "exampleFull": "With chisel and mallet, Fred started shaping the block of wood into a toy."
+  },
+  {
+    "word": "geologist",
+    "grade": 5,
+    "forms": [
+      "geologist"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Geological Appraiser",
+          "set": "The Lost Caverns of Ixalan",
+          "image": "https://cards.scryfall.io/normal/front/7/f/7f9c1a82-695b-4df2-8e51-2d71a62e7baf.jpg?1783913759",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Tectonic Edge",
+          "set": "Commander 2014",
+          "image": "https://cards.scryfall.io/normal/front/9/4/94b9d7af-3e6f-4227-bb7d-a17d6f250535.jpg?1783938806",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Geode Rager",
+          "set": "Commander Legends: Battle for Baldur's Gate",
+          "image": "https://cards.scryfall.io/normal/front/1/c/1c5974dd-78fc-4bfb-8678-72041c797584.jpg?1783922423",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a specialist in the history of Earth and its life especially as recorded in rocks.",
+    "example": "The _____ conducted a survey of the rock masses and mineral resources of the area.",
+    "exampleFull": "The geologist conducted a survey of the rock masses and mineral resources of the area."
+  },
+  {
+    "word": "organism",
+    "grade": 5,
+    "forms": [
+      "organism"
+    ],
+    "cards": [
+      {
+        "match": "text",
+        "text": "Flying, lifelink\nMental Organism — Pay 3 life: M.O.D.O.K. connives. Activate only during your turn. (Draw a card, then discard a card. If you discarded a nonland card, put a +1/+1 counter on this creature.)\nDesigned Only for Killing — Creatures your opponents control get -1/-1.",
+        "card": {
+          "name": "M.O.D.O.K.",
+          "set": "Marvel Super Heroes",
+          "image": "https://cards.scryfall.io/normal/front/3/8/38e87542-50f7-4812-9338-84e4b9b7bb44.jpg?1783902940",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "In the late stages of a Tyranid invasion, sessile organisms take root in a planet's crust, converting its resources into biomass that can be extracted by the Hive Fleet.",
+        "card": {
+          "name": "Exotic Orchard",
+          "set": "Warhammer 40,000 Commander",
+          "image": "https://cards.scryfall.io/normal/front/e/c/ec9c7011-694b-4705-b85c-bf4edf26e437.jpg?1783920715",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "Every world is an organism, able to grow new lands. Some just do it faster than others.",
+        "card": {
+          "name": "Evolving Wilds",
+          "set": "Dominaria United Commander",
+          "image": "https://cards.scryfall.io/normal/front/b/2/b2f20d21-6666-4851-a293-469152c347cf.jpg?1783921387",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "an individual constituted to carry on the activities of life by means of parts more or less separate in function but mutually dependent: a living being.",
+    "example": "Sydney truly believes her cockapoo is more lovable than any other _____ on Earth.",
+    "exampleFull": "Sydney truly believes her cockapoo is more lovable than any other organism on Earth."
+  },
+  {
+    "word": "atmosphere",
+    "grade": 5,
+    "forms": [
+      "atmosphere"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Atmosphere Surgeon",
+        "card": {
+          "name": "Atmosphere Surgeon",
+          "set": "Phyrexia: All Will Be One",
+          "image": "https://cards.scryfall.io/normal/front/c/6/c66988ca-29d5-45ea-8d68-c8e0e4c3ffb1.jpg?1783918069",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "Class-Y planets exhibit toxic atmospheres and temperatures exceeding 500 kelvins, making them hostile to nearly all life and earning them the nickname \"Demon-class planets.\"",
+        "card": {
+          "name": "Scorched Geyser",
+          "set": "Star Trek Commander",
+          "image": "https://cards.scryfall.io/normal/front/8/9/89427d42-2288-4c27-a995-6ca333e2030c.jpg?1793112056",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "At the lash of the hive ship's feeder tentacles, the cruiser vented atmosphere, cargo, and crew members into the void.",
+        "card": {
+          "name": "Hull Breach",
+          "set": "Warhammer 40,000 Commander",
+          "image": "https://cards.scryfall.io/normal/front/a/6/a644b428-44b4-4f76-a1e7-0bbd134774da.jpg?1783920766",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "the whole mass of air surrounding the earth.",
+    "example": "The 1995 Nobel Prize in Chemistry was awarded to Paul Crutzen, Mario Molina, and F. Sherwood Rowland for their work on ozone in the _____.",
+    "exampleFull": "The 1995 Nobel Prize in Chemistry was awarded to Paul Crutzen, Mario Molina, and F. Sherwood Rowland for their work on ozone in the atmosphere."
+  },
+  {
+    "word": "truant",
+    "grade": 5,
+    "forms": [
+      "truant"
+    ],
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "It roams the halls for truant students, who suddenly find themselves back in class.",
+        "card": {
+          "name": "Flickering Hound",
+          "set": "Reality Fracture",
+          "image": "https://cards.scryfall.io/normal/front/6/8/686f3a25-305d-4f02-8972-eba7b8e9635f.jpg?1789470769",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "adjective",
+    "definition": "absent from school without permission.",
+    "example": "Mrs. Smith suspected that the group of teens at the mall at 10 a.m. on a weekday were _____.",
+    "exampleFull": "Mrs. Smith suspected that the group of teens at the mall at 10 a.m. on a weekday were truant."
+  },
+  {
+    "word": "helium",
+    "grade": 5,
+    "forms": [
+      "helium"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Helium Squirter",
+        "card": {
+          "name": "Helium Squirter",
+          "set": "Ravnica: Clue Edition",
+          "image": "https://cards.scryfall.io/normal/front/5/4/54eb659a-f087-41b3-8e66-a895b70a9060.jpg?1783912558",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a very light colorless inert gas used for diluting oxygen, inflating balloons, and in many chemical and metallurgical processes.",
+    "example": "Marco’s voice became high-pitched when he inhaled _____ from the inflated balloon.",
+    "exampleFull": "Marco’s voice became high-pitched when he inhaled helium from the inflated balloon."
+  },
+  {
+    "word": "chimpanzees",
+    "grade": 5,
+    "forms": [
+      "chimpanzees",
+      "chimpanzee"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Simian Spirit Guide",
+          "set": "Time Spiral Remastered",
+          "image": "https://cards.scryfall.io/normal/front/0/e/0e57335d-4066-4d73-83cd-67a215e01a4e.jpg?1783927787",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Gorilla Chieftain",
+          "set": "Seventh Edition",
+          "image": "https://cards.scryfall.io/normal/front/9/e/9e76185a-519f-4bec-b399-989ebddbab71.jpg?1783945426",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Gorilla Shaman",
+          "set": "Modern Horizons 2",
+          "image": "https://cards.scryfall.io/normal/front/c/8/c8f8ee19-3a88-40fa-85d8-386ffe06efd7.jpg?1783926782",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      }
+    ],
+    "pos": "plural noun",
+    "definition": "anthropoid apes of equatorial Africa that are smaller and more arboreal than the gorillas.",
+    "example": "Jane Goodall studied _____ for decades in Africa, and was the first scientist to report on their use of tools.",
+    "exampleFull": "Jane Goodall studied chimpanzees for decades in Africa, and was the first scientist to report on their use of tools."
+  },
+  {
+    "word": "annoyance",
+    "grade": 5,
+    "forms": [
+      "annoyance"
+    ],
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "Archmage attacks are little more than annoyances to Kalamax.",
+        "card": {
+          "name": "Deflecting Swat",
+          "set": "Commander Masters",
+          "image": "https://cards.scryfall.io/normal/front/b/4/b4b36435-55b3-4615-8812-af41d4fc64d9.jpg?1783915656",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "Liliana viewed the attention of the angels as a testament to her power. Even so, they were an annoyance.",
+        "card": {
+          "name": "Unholy Hunger",
+          "set": "Ultimate Masters",
+          "image": "https://cards.scryfall.io/normal/front/c/6/c6883e3c-265e-408a-b733-35b89b66dabd.jpg?1783933810",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "As imps they were an annoyance. As nim they are a pestilence.",
+        "card": {
+          "name": "Nim Shrieker",
+          "set": "Mirrodin",
+          "image": "https://cards.scryfall.io/normal/front/c/3/c3a2c39b-b302-4cc3-b507-e4fe00614036.jpg?1783944545",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a source of vexation or irritation : a bothersome disturbance.",
+    "example": "Colin blocked out the _____ of his sister’s loud phone call with some headphones and music.",
+    "exampleFull": "Colin blocked out the annoyance of his sister’s loud phone call with some headphones and music."
+  },
+  {
+    "word": "concentrate",
+    "grade": 5,
+    "forms": [
+      "concentrate"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Concentrate",
+        "card": {
+          "name": "Concentrate",
+          "set": "Foundations Jumpstart",
+          "image": "https://cards.scryfall.io/normal/front/c/2/c2ce12b6-2a6e-4179-9056-3eae7e5e7aab.jpg?1783908774",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "\"Don't try to hit your enemies. Concentrate on the space between them, and fill the air with doom.\"\n—Spear-Tribe teaching",
+        "card": {
+          "name": "Arc Trail",
+          "set": "Planechase Anthology",
+          "image": "https://cards.scryfall.io/normal/front/5/6/56306d90-7f58-4559-954c-f8ca43d04be8.jpg?1783936836",
+          "layout": "normal",
+          "setType": "planechase"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "They evolved the ability to concentrate their neural activity into a single pulse, causing a disruptive but usually suicidal blast of psionic energy.",
+        "card": {
+          "name": "Psionic Sliver",
+          "set": "Time Spiral",
+          "image": "https://cards.scryfall.io/normal/front/2/5/2559ca03-4442-47c5-bd6e-84e71cfa6ca5.jpg?1783943242",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "verb",
+    "definition": "to bring or direct toward a common center or objective : to focus.",
+    "example": "Amiyah knew if she could only _____ during the biology test, she would pass with flying colors.",
+    "exampleFull": "Amiyah knew if she could only concentrate during the biology test, she would pass with flying colors."
+  },
+  {
+    "word": "territory",
+    "grade": 5,
+    "forms": [
+      "territory"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Territory Forge",
+        "card": {
+          "name": "Territory Forge",
+          "set": "The Big Score",
+          "image": "https://cards.scryfall.io/normal/front/7/1/71059bc8-f63a-4d9c-9d08-2e995e74cc59.jpg?1783912000",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Territory Culler",
+        "card": {
+          "name": "Territory Culler",
+          "set": "Modern Horizons 3",
+          "image": "https://cards.scryfall.io/normal/front/9/c/9c249aa6-c65c-4572-8e2e-c3899638ecce.jpg?1783911255",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Unclaimed Territory",
+        "card": {
+          "name": "Unclaimed Territory",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/d/3/d3782952-3839-4a94-95bc-716611d3ece6.jpg?1783903190",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a geographical area belonging to or under the jurisdiction of a political authority.",
+    "example": "A dispute over _____ between Michigan and Ohio led to the 1835 Toledo War.",
+    "exampleFull": "A dispute over territory between Michigan and Ohio led to the 1835 Toledo War."
+  },
+  {
+    "word": "albino",
+    "grade": 5,
+    "forms": [
+      "albino"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Albino Troll",
+        "card": {
+          "name": "Albino Troll",
+          "set": "Duel Decks Anthology: Garruk vs. Liliana",
+          "image": "https://cards.scryfall.io/normal/front/1/1/114fefca-8472-4c09-ae61-75d300d6e681.jpg?1783938761",
+          "layout": "normal",
+          "setType": "duel_deck"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "The loxodon ascribe religious superiority to those born albino, believing them to be spiritually pure.",
+        "card": {
+          "name": "Loxodon Anchorite",
+          "set": "Fifth Dawn",
+          "image": "https://cards.scryfall.io/normal/front/a/5/a55f0113-3ced-49c7-9fa8-f1cc873bdc4c.jpg?1783944411",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "any organism exhibiting deficient pigmentation.",
+    "example": "One of the rabbits in the litter was an _____.",
+    "exampleFull": "One of the rabbits in the litter was an albino."
+  },
+  {
+    "word": "monorail",
+    "grade": 5,
+    "forms": [
+      "monorail"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Renegade Freighter",
+          "set": "Kaladesh",
+          "image": "https://cards.scryfall.io/normal/front/7/a/7a10e2c3-0132-4eb2-94f0-5915caca2a17.jpg?1783937150",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Cultivator's Caravan",
+          "set": "Foundations",
+          "image": "https://cards.scryfall.io/normal/front/2/4/249aa94c-85ab-4606-aa2c-c902bd83ac21.jpg?1783908909",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Skysovereign, Consul Flagship",
+          "set": "Neon Dynasty Commander",
+          "image": "https://cards.scryfall.io/normal/front/4/f/4f8075be-8932-49b3-990b-4b365fa27e94.jpg?1783923937",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a single rail track for railway cars that usually sit over it or hang suspended from it.",
+    "example": "America’s first _____ opened in Disneyland in 1959.",
+    "exampleFull": "America’s first monorail opened in Disneyland in 1959."
+  },
+  {
+    "word": "indigo",
+    "grade": 5,
+    "forms": [
+      "indigo"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Indigo Faerie",
+        "card": {
+          "name": "Indigo Faerie",
+          "set": "Eventide",
+          "image": "https://cards.scryfall.io/normal/front/6/2/62e6e481-a050-4515-a557-d59ba6136ff6.jpg?1783942690",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "The Indigo Revolution ousted the Consulate once and for all. Now the citizens of Avishkar cheer for the Aether Rangers as they try to bring victory and glory to their new nation.",
+        "card": {
+          "name": "Thornwood Falls",
+          "set": "Aetherdrift",
+          "image": "https://cards.scryfall.io/normal/front/4/7/4723a303-7f20-4399-8bc6-6a27a61a3532.jpg?1783907838",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "The indigo dragon gladly traded a bit of its hoard for everlasting moonlight.",
+        "card": {
+          "name": "Shimmer Dragon",
+          "set": "Murders at Karlov Manor Commander",
+          "image": "https://cards.scryfall.io/normal/front/3/9/3983a11e-8a8a-4d9d-868b-13e0c3719abb.jpg?1783913013",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a variable color averaging a dark grayish blue.",
+    "example": "The fashion magazine declared _____ to be the color of the season.",
+    "exampleFull": "The fashion magazine declared indigo to be the color of the season."
+  },
+  {
+    "word": "alphabetical",
+    "grade": 5,
+    "forms": [
+      "alphabetical"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Index",
+          "set": "Magic 2013",
+          "image": "https://cards.scryfall.io/normal/front/7/8/785fd0b8-7e98-44f5-8012-b9dadb31f9b0.jpg?1783940505",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Scroll Rack",
+          "set": "Commander Legends",
+          "image": "https://cards.scryfall.io/normal/front/d/f/dfaaa58d-89bb-4cb3-96a6-b480e6f6954e.jpg?1783928747",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Elvish Archivist",
+          "set": "Wilds of Eldraine",
+          "image": "https://cards.scryfall.io/normal/front/0/6/0670dbf0-b150-4e8d-bb40-f768b2f06fe5.jpg?1783915083",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "adjective",
+    "definition": "arranged, subdivided, or proceeding according to the order of the letters of a language arranged in a customary order.",
+    "example": "Ms. Roach asked the students to line up in _____ order by last name.",
+    "exampleFull": "Ms. Roach asked the students to line up in alphabetical order by last name."
+  },
+  {
+    "word": "Oregon",
+    "grade": 5,
+    "forms": [
+      "Oregon"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Sylvan Ranger",
+          "set": "Jumpstart",
+          "image": "https://cards.scryfall.io/normal/front/e/3/e36a5be0-a730-4cb7-9d1e-6ae84b5bc872.jpg?1783930350",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Elvish Pioneer",
+          "set": "Eighth Edition",
+          "image": "https://cards.scryfall.io/normal/front/8/8/88244522-1cf3-40a6-9ff7-bb78f2151b60.jpg?1783944684",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Treetop Village",
+          "set": "Duel Decks: Elves vs. Inventors",
+          "image": "https://cards.scryfall.io/normal/front/1/4/14394198-0993-46ee-a3ea-5c7084a78772.jpg?1783935082",
+          "layout": "normal",
+          "setType": "duel_deck"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "state in the northwestern part of the U.S. bordering the Pacific.",
+    "example": "_____ is reportedly home to the largest organism in the world, which is a fungus that runs underneath nearly nine kilometers of a national forest.",
+    "exampleFull": "Oregon is reportedly home to the largest organism in the world, which is a fungus that runs underneath nearly nine kilometers of a national forest."
+  },
+  {
+    "word": "prejudice",
+    "grade": 5,
+    "forms": [
+      "prejudice"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Invoke Prejudice",
+        "card": {
+          "name": "Invoke Prejudice",
+          "set": "Legends",
+          "image": "https://cards.scryfall.io/normal/front/9/0/903d9fde-d7da-4a0e-a337-b63023c6d74b.jpg?1783948074",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "\"What makes a frog lizard any worse than a bird horse? Prejudice against the Simic, that's what. It's unfair!\"\n—Thados Arquef,\nGuardian Project biomancer",
+        "card": {
+          "name": "Concordia Pegasus",
+          "set": "Ravnica Allegiance",
+          "image": "https://cards.scryfall.io/normal/front/8/a/8a7fdf7b-022c-4900-9344-9b13d41c1604.jpg?1783933722",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "Enforcing absolute quiet with extreme prejudice since 3285 AR.",
+        "card": {
+          "name": "Automatic Librarian",
+          "set": "Dominaria United",
+          "image": "https://cards.scryfall.io/normal/front/6/c/6c3d7ece-0f57-4213-a0ab-a9d7c1536ebb.jpg?1783921271",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "an irrational attitude of hostility directed against an individual, a group, a race, or their supposed characteristics.",
+    "example": "Clara is well-known in her city as a social activist who fights injustices and racial _____.",
+    "exampleFull": "Clara is well-known in her city as a social activist who fights injustices and racial prejudice."
+  },
+  {
+    "word": "calico",
+    "grade": 5,
+    "forms": [
+      "calico",
+      "calicos"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Ajani's Pridemate",
+          "set": "Foundations",
+          "image": "https://cards.scryfall.io/normal/front/2/2/222c1a68-e34c-4103-b1be-17d4ceaef6ce.jpg?1783909088",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Savannah Lions",
+          "set": "Foundations",
+          "image": "https://cards.scryfall.io/normal/front/9/c/9c9ac1bc-cdf3-4fa6-8319-a7ea164e9e47.jpg?1783909083",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Pouncing Cheetah",
+          "set": "Jumpstart",
+          "image": "https://cards.scryfall.io/normal/front/7/3/73f5156b-b200-41f7-8b93-557c4cdc2bf7.jpg?1783930357",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a blotched or spotted animal.",
+    "example": "Morgan owns four cats: three tabbies and a _____ named Patches.",
+    "exampleFull": "Morgan owns four cats: three tabbies and a calico named Patches."
+  },
+  {
+    "word": "cartridge",
+    "grade": 5,
+    "forms": [
+      "cartridge"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Powder Keg",
+          "set": "Urza's Destiny",
+          "image": "https://cards.scryfall.io/normal/front/4/d/4d9715c2-9036-4ae2-a5b4-1b190d50c963.jpg?1783946055",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Goblin Cannon",
+          "set": "Fifth Dawn",
+          "image": "https://cards.scryfall.io/normal/front/b/0/b023c0cd-7046-418b-ad31-5c91c6930d45.jpg?1783944381",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Shrapnel Blast",
+          "set": "Duel Decks: Elves vs. Inventors",
+          "image": "https://cards.scryfall.io/normal/front/a/e/ae1c5afc-81b4-438a-928e-0b0aefae191a.jpg?1783935072",
+          "layout": "normal",
+          "setType": "duel_deck"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a case for holding integrated circuits containing a computer program.",
+    "example": "When Jerry found an old video game system in the basement, he was stunned at how big the _____ used to be.",
+    "exampleFull": "When Jerry found an old video game system in the basement, he was stunned at how big the cartridge used to be."
+  },
+  {
+    "word": "tortillas",
+    "grade": 5,
+    "forms": [
+      "tortillas",
+      "tortilla"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Bake into a Pie",
+          "set": "Foundations",
+          "image": "https://cards.scryfall.io/normal/front/2/a/2ab0e660-86a3-4b92-82fa-77dcb5db947d.jpg?1783909076",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Gingerbread Cabin",
+          "set": "Commander 2021",
+          "image": "https://cards.scryfall.io/normal/front/3/b/3b583cc8-95e6-4772-afe3-d405b65836e0.jpg?1783927494",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Feasting Troll King",
+          "set": "Throne of Eldraine",
+          "image": "https://cards.scryfall.io/normal/front/9/a/9a6bb435-1205-416a-a5a0-ca6d37b4dcb2.jpg?1783932612",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "plural noun",
+    "definition": "round thin cakes of unleavened cornmeal bread usually eaten hot with a topping or filling that may include ground meat, cheese, and any of various sauces.",
+    "example": "Nexelina divided the masa into balls and pressed corn _____ for the tacos.",
+    "exampleFull": "Nexelina divided the masa into balls and pressed corn tortillas for the tacos."
+  },
+  {
+    "word": "fertilizer",
+    "grade": 5,
+    "forms": [
+      "fertilizer",
+      "fertiliser"
+    ],
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "At the Vault-Tec Agricultural Research Center, Mr. Handy robots were repurposed for farming—and turning intruders into fertilizer.",
+        "card": {
+          "name": "Swords to Plowshares",
+          "set": "Fallout",
+          "image": "https://cards.scryfall.io/normal/front/e/d/ed55827d-1d72-4884-8a4f-fe7acbedab2c.jpg?1783912365",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "Wherever it grows, wood rots, walls turn gray, and flesh becomes fertilizer.",
+        "card": {
+          "name": "Insidious Fungus",
+          "set": "Duskmourn: House of Horror",
+          "image": "https://cards.scryfall.io/normal/front/d/6/d60d2e62-06da-410a-81ed-6cebb2632fb6.jpg?1783909452",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "Newgrowns need love, attention, and fertilizer.",
+        "card": {
+          "name": "Tend the Sprigs",
+          "set": "Lorwyn Eclipsed",
+          "image": "https://cards.scryfall.io/normal/front/3/8/388f6d9d-bb9a-4a3d-93c5-701db194863c.jpg?1783904419",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a substance used to enrich soil.",
+    "example": "Camille discovered that she had been using too much _____ on her African violets.",
+    "exampleFull": "Camille discovered that she had been using too much fertilizer on her African violets."
+  },
+  {
+    "word": "synthetic",
+    "grade": 5,
+    "forms": [
+      "synthetic"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Synthetic Destiny",
+        "card": {
+          "name": "Synthetic Destiny",
+          "set": "Reality Fracture Commander",
+          "image": "https://cards.scryfall.io/normal/front/7/8/78ab1d69-da01-424b-9d09-ef985aef4cbd.jpg?1789599820",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "Professor Horton's synthetic man was dubbed \"The Human Torch\" for its tendency to burst into flames upon contact with air.",
+        "card": {
+          "name": "Molten Duplication",
+          "set": "Secret Lair Countdown",
+          "image": "https://cards.scryfall.io/normal/front/6/f/6f67598f-1a3c-4f24-8a37-2a437247e7af.jpg?1796615036",
+          "layout": "normal",
+          "setType": "box"
+        }
+      }
+    ],
+    "pos": "adjective",
+    "definition": "produced by artificial processes : man-made.",
+    "example": "To reduce calories, the sugar content of some foods is replaced by _____ sweeteners.",
+    "exampleFull": "To reduce calories, the sugar content of some foods is replaced by synthetic sweeteners."
+  },
+  {
+    "word": "sorceress",
+    "grade": 6,
+    "forms": [
+      "sorceress"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Sorceress Queen",
+        "card": {
+          "name": "Sorceress Queen",
+          "set": "Fifth Edition",
+          "image": "https://cards.scryfall.io/normal/front/6/5/657979b3-6e4f-41a8-a518-4bd329307770.jpg?1783946921",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Dakmor Sorceress",
+        "card": {
+          "name": "Dakmor Sorceress",
+          "set": "Starter 1999",
+          "image": "https://cards.scryfall.io/normal/front/e/8/e8e355d8-a142-4504-9a27-721b6140dc8a.jpg?1783946035",
+          "layout": "normal",
+          "setType": "starter"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Sorceress's Schemes",
+        "card": {
+          "name": "Sorceress's Schemes",
+          "set": "Final Fantasy",
+          "image": "https://cards.scryfall.io/normal/front/7/e/7efd7627-0754-4685-9d04-8f5f82f45632.jpg?1783906596",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a woman who practices black magic.",
+    "example": "In the Middle Ages, a woman accused of being a _____ was liable to be executed.",
+    "exampleFull": "In the Middle Ages, a woman accused of being a sorceress was liable to be executed."
+  },
+  {
+    "word": "salamanders",
+    "grade": 6,
+    "forms": [
+      "salamanders",
+      "salamander"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Pyric Salamander",
+        "card": {
+          "name": "Pyric Salamander",
+          "set": "Mirage",
+          "image": "https://cards.scryfall.io/normal/front/7/f/7f2dc1a7-4b70-4643-90a8-fdc7877c01ca.jpg?1783947074",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Scalding Salamander",
+        "card": {
+          "name": "Scalding Salamander",
+          "set": "Exodus",
+          "image": "https://cards.scryfall.io/normal/front/5/a/5a0e9433-88d7-4bfc-99a0-ff47807fd594.jpg?1783946508",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Flowstone Salamander",
+        "card": {
+          "name": "Flowstone Salamander",
+          "set": "Tempest",
+          "image": "https://cards.scryfall.io/normal/front/b/f/bf5b6749-42a6-498b-8908-b28d1749dea6.jpg?1783946630",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "plural noun",
+    "definition": "various chiefly small amphibians that superficially resemble lizards but are scaleless and covered with a soft moist skin, are usually semiterrestrial as adults living in moist dark places but mostly pass through an aquatic larval stage during which they breathe by gills, are wholly inoffensive to humans, and feed on small animals (such as aquatic worms and insects).",
+    "example": "_____ are amphibians that can lay up to 450 eggs at a time.",
+    "exampleFull": "Salamanders are amphibians that can lay up to 450 eggs at a time."
+  },
+  {
+    "word": "singularity",
+    "grade": 6,
+    "forms": [
+      "singularity"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Naked Singularity",
+        "card": {
+          "name": "Naked Singularity",
+          "set": "Ice Age",
+          "image": "https://cards.scryfall.io/normal/front/c/a/cabadfb2-93cd-4c7a-b901-59c3dd1a7c3c.jpg?1783947457",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Eye of Singularity",
+        "card": {
+          "name": "Eye of Singularity",
+          "set": "Visions",
+          "image": "https://cards.scryfall.io/normal/front/f/a/fa84e4ad-738a-4d23-a84c-06c39ff4200b.jpg?1783947007",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Singularity Rupture",
+        "card": {
+          "name": "Singularity Rupture",
+          "set": "Edge of Eternities",
+          "image": "https://cards.scryfall.io/normal/front/a/3/a34012e3-ec7a-4713-a2c2-f8efff49e364.jpg?1783905925",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "an unusual manifestation or eccentricity in manner or behavior.",
+    "example": "The _____ of their behavior led Mrs. Sayid to believe her children were up to something.",
+    "exampleFull": "The singularity of their behavior led Mrs. Sayid to believe her children were up to something."
+  },
+  {
+    "word": "convertible",
+    "grade": 6,
+    "forms": [
+      "convertible"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Smuggler's Copter",
+          "set": "Neon Dynasty Commander",
+          "image": "https://cards.scryfall.io/normal/front/2/6/2680ed41-da35-475a-9d80-ae2f4686feed.jpg?1783923937",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Brightfield Glider",
+          "set": "Aetherdrift",
+          "image": "https://cards.scryfall.io/normal/front/7/e/7eb819eb-ba5c-4449-87b5-3894380558bc.jpg?1783907922",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Aethersphere Harvester",
+          "set": "Aether Revolt",
+          "image": "https://cards.scryfall.io/normal/front/4/1/4160bb5f-4b49-4535-94f5-776d7abd1d1a.jpg?1783936732",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "an automobile having a top that may be folded back, lowered, or removed.",
+    "example": "In the summer, Louise loves nothing more than cruising the highway in her _____.",
+    "exampleFull": "In the summer, Louise loves nothing more than cruising the highway in her convertible."
+  },
+  {
+    "word": "battalion",
+    "grade": 6,
+    "forms": [
+      "battalion"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Hexhaven Battalion",
+        "card": {
+          "name": "Hexhaven Battalion",
+          "set": "Reality Fracture",
+          "image": "https://cards.scryfall.io/normal/front/3/b/3b6ac80e-c726-4bd0-893a-e666041a04a6.jpg?1789556695",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Talara's Battalion",
+        "card": {
+          "name": "Talara's Battalion",
+          "set": "Duel Decks: Elves vs. Inventors",
+          "image": "https://cards.scryfall.io/normal/front/3/6/366c5992-e97f-4f15-bea9-8a62675e46a5.jpg?1783935085",
+          "layout": "normal",
+          "setType": "duel_deck"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Makeshift Battalion",
+        "card": {
+          "name": "Makeshift Battalion",
+          "set": "Ravnica Remastered",
+          "image": "https://cards.scryfall.io/normal/front/1/e/1ef55c3a-bba0-4379-b744-79eb91bcafe7.jpg?1783913345",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a considerable body of troops organized to act together : an army.",
+    "example": "The third _____ departed for the front line at dawn.",
+    "exampleFull": "The third battalion departed for the front line at dawn."
+  },
+  {
+    "word": "initiation",
+    "grade": 6,
+    "forms": [
+      "initiation"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Rites of Initiation",
+        "card": {
+          "name": "Rites of Initiation",
+          "set": "Odyssey",
+          "image": "https://cards.scryfall.io/normal/front/6/f/6f2fc246-2e95-456f-aa4e-97768c4f4bb4.jpg?1783945225",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Snake Cult Initiation",
+        "card": {
+          "name": "Snake Cult Initiation",
+          "set": "Future Sight",
+          "image": "https://cards.scryfall.io/normal/front/9/3/93b47606-82d1-402c-b1c6-591457b10d86.jpg?1783943108",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "\"Wherever you are in the city, you can feel the presence of the God-Pharaoh. Take comfort in that.\"\n—Ukhat, vizier of initiation",
+        "card": {
+          "name": "Splendid Agony",
+          "set": "Amonkhet",
+          "image": "https://cards.scryfall.io/normal/front/5/8/58d38abd-116d-4015-91e4-3fc267ad099d.jpg?1783936498",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "the rites, ceremonies, ordeals, or instructions with which one is made a member of a sect or society or is invested with a particular function or status.",
+    "example": "The fraternity made its new members drink a teaspoon of hot sauce as part of their _____.",
+    "exampleFull": "The fraternity made its new members drink a teaspoon of hot sauce as part of their initiation."
+  },
+  {
+    "word": "perimeter",
+    "grade": 6,
+    "forms": [
+      "perimeter"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Perimeter Patrol",
+        "card": {
+          "name": "Perimeter Patrol",
+          "set": "The Brothers' War",
+          "image": "https://cards.scryfall.io/normal/front/d/4/d4719bc1-4c27-45d8-89f7-8c76ccf946d2.jpg?1783920042",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Perimeter Captain",
+        "card": {
+          "name": "Perimeter Captain",
+          "set": "Worldwake",
+          "image": "https://cards.scryfall.io/normal/front/4/e/4e532309-5cf9-4d12-b673-f9baad30b800.jpg?1783942065",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Perimeter Enforcer",
+        "card": {
+          "name": "Perimeter Enforcer",
+          "set": "Murders at Karlov Manor",
+          "image": "https://cards.scryfall.io/normal/front/1/f/1f88d077-5082-4a67-91e4-97aafb9a5e91.jpg?1783912919",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "the measure of the boundary of a closed plane figure; specifically : the sum of the lengths of the line segments forming a polygon.",
+    "example": "Laila knew how to calculate the _____ of a rectangle, but she couldn’t remember how to calculate the area.",
+    "exampleFull": "Laila knew how to calculate the perimeter of a rectangle, but she couldn’t remember how to calculate the area."
+  },
+  {
+    "word": "materialize",
+    "grade": 6,
+    "forms": [
+      "materialize",
+      "materialise",
+      "materialized",
+      "materializes"
+    ],
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "It materialized in the mist, and the invading horde broke like waves against solid rock.",
+        "card": {
+          "name": "Phantasmal Shieldback",
+          "set": "Foundations Jumpstart",
+          "image": "https://cards.scryfall.io/normal/front/3/c/3c28ae5c-e773-43bd-a328-c3d6046d24be.jpg?1783908869",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      }
+    ],
+    "pos": "verb",
+    "definition": "to come into actual existence : to develop into something tangible.",
+    "example": "The skill of the budding artist becomes evident as his portraits _____.",
+    "exampleFull": "The skill of the budding artist becomes evident as his portraits materialize."
+  },
+  {
+    "word": "meticulous",
+    "grade": 6,
+    "forms": [
+      "meticulous"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Meticulous Archive",
+        "card": {
+          "name": "Meticulous Archive",
+          "set": "Murders at Karlov Manor",
+          "image": "https://cards.scryfall.io/normal/front/6/5/652236c2-84ef-45e4-b5fc-ed6170bc3d6c.jpg?1783912824",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Meticulous Commons",
+        "card": {
+          "name": "Meticulous Commons",
+          "set": "Reality Fracture",
+          "image": "https://cards.scryfall.io/normal/front/9/3/93ac525e-1919-43dd-aba4-073b7e4c1768.jpg?1789557002",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Meticulous Artisan",
+        "card": {
+          "name": "Meticulous Artisan",
+          "set": "Tarkir: Dragonstorm",
+          "image": "https://cards.scryfall.io/normal/front/b/a/baf4c9dd-0546-41ac-a7ba-0bc312fef31e.jpg?1783907359",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "adjective",
+    "definition": "commendably thorough or precise : strict.",
+    "example": "Dr. Sharma is a heart surgeon known for his _____ work habits.",
+    "exampleFull": "Dr. Sharma is a heart surgeon known for his meticulous work habits."
+  },
+  {
+    "word": "hypothermia",
+    "grade": 6,
+    "forms": [
+      "hypothermia"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Frost Bite",
+          "set": "Kaldheim",
+          "image": "https://cards.scryfall.io/normal/front/9/4/9423318a-c5a8-48d2-92f5-280d15a050a6.jpg?1783928228",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Deep Freeze",
+          "set": "Dominaria",
+          "image": "https://cards.scryfall.io/normal/front/5/1/51765d87-e842-4d84-aaf0-998737fe754c.jpg?1783935026",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Frozen Solid",
+          "set": "Coldsnap",
+          "image": "https://cards.scryfall.io/normal/front/7/2/72c00743-d208-4aed-939a-d70de2d759b9.jpg?1783943359",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "subnormal temperature of the body often induced artificially to facilitate cardiac surgery.",
+    "example": "The men from the capsized boat were rescued but had to be treated for _____ because the water was so cold.",
+    "exampleFull": "The men from the capsized boat were rescued but had to be treated for hypothermia because the water was so cold."
+  },
+  {
+    "word": "megahertz",
+    "grade": 6,
+    "forms": [
+      "megahertz"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Static Orb",
+          "set": "Seventh Edition",
+          "image": "https://cards.scryfall.io/normal/front/8/6/86bf43b1-8d4e-4759-bb2d-0b2e03ba7012.jpg?1783945379",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Galvanic Blast",
+          "set": "Double Masters",
+          "image": "https://cards.scryfall.io/normal/front/0/c/0cf8cb1e-314a-4894-82df-f9812825f52e.jpg?1783930164",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Electrostatic Field",
+          "set": "Outlaws of Thunder Junction Commander",
+          "image": "https://cards.scryfall.io/normal/front/2/1/21923a95-e65e-4f4a-81f8-fc0895beb107.jpg?1783911922",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a unit of frequency equal to one million cycles per second.",
+    "example": "Justine’s favorite AM station broadcasts on a frequency of exactly one _____.",
+    "exampleFull": "Justine’s favorite AM station broadcasts on a frequency of exactly one megahertz."
+  },
+  {
+    "word": "arthritis",
+    "grade": 6,
+    "forms": [
+      "arthritis"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Crippling Fatigue",
+          "set": "Torment",
+          "image": "https://cards.scryfall.io/normal/front/0/b/0bb53a87-ba48-4c77-b284-3be321c8836e.jpg?1783945158",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Crippling Chill",
+          "set": "Modern Masters 2017",
+          "image": "https://cards.scryfall.io/normal/front/5/3/53f73e5f-6228-494f-b74e-aca3520dc2b2.jpg?1783936671",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Weakness",
+          "set": "Masters Edition IV",
+          "image": "https://cards.scryfall.io/normal/front/c/f/cffbac05-7e36-4c6b-a572-04706d5d2799.jpg?1783941440",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "inflammation of one or more joints due to infectious, metabolic, or constitutional causes.",
+    "example": "Theo’s _____ keeps him from playing tennis, but he can still play pickleball.",
+    "exampleFull": "Theo’s arthritis keeps him from playing tennis, but he can still play pickleball."
+  },
+  {
+    "word": "insurrection",
+    "grade": 6,
+    "forms": [
+      "insurrection"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Insurrection",
+        "card": {
+          "name": "Insurrection",
+          "set": "Commander Masters",
+          "image": "https://cards.scryfall.io/normal/front/d/f/df8a0a8c-1953-46e6-9da5-b4c20909ce1c.jpg?1783915648",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Spreading Insurrection",
+        "card": {
+          "name": "Spreading Insurrection",
+          "set": "Modern Horizons 2",
+          "image": "https://cards.scryfall.io/normal/front/f/1/f1c1918b-2f7a-4cab-9547-029ebc589000.jpg?1783926838",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "an act or instance of revolting against civil or political authority or against an established government.",
+    "example": "The dictator quickly suppressed the peasants’ _____.",
+    "exampleFull": "The dictator quickly suppressed the peasants’ insurrection."
+  },
+  {
+    "word": "pentathlete",
+    "grade": 6,
+    "forms": [
+      "pentathlete"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Arena Athlete",
+          "set": "Foundations Jumpstart",
+          "image": "https://cards.scryfall.io/normal/front/e/1/e1956208-3eca-4d64-a124-2a62d62b0811.jpg?1783908699",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Hero of Iroas",
+          "set": "Ultimate Masters",
+          "image": "https://cards.scryfall.io/normal/front/f/c/fcc9a63b-e7cd-404a-8d5c-0c1396e16d0b.jpg?1783933871",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "one participating in an athletic contest involving participation by each contestant in five different events.",
+    "example": "Jim Thorpe is widely regarded as the most famous _____ after his performance at the Stockholm Olympics in 1912.",
+    "exampleFull": "Jim Thorpe is widely regarded as the most famous pentathlete after his performance at the Stockholm Olympics in 1912."
+  },
+  {
+    "word": "fascism",
+    "grade": 6,
+    "forms": [
+      "fascism"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Propaganda",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/a/c/ac943e31-26bc-4b54-b73f-460e6e402d86.jpg?1783903239",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Authority of the Consuls",
+          "set": "Foundations",
+          "image": "https://cards.scryfall.io/normal/front/4/2/42ce2d7f-5924-47c0-b5ed-dacf9f9617a0.jpg?1783909087",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Oppressive Rays",
+          "set": "Magic 2015",
+          "image": "https://cards.scryfall.io/normal/front/5/3/53555768-edad-4441-b6a7-ea2a7cb38abd.jpg?1783939200",
+          "layout": "normal",
+          "setType": "core"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "any program for setting up a centralized autocratic national regime that has severely nationalistic policies, exercises rigid censorship, and forcibly suppresses opposition.",
+    "example": "Given the previous regime’s _____, a coup was inevitable.",
+    "exampleFull": "Given the previous regime’s fascism, a coup was inevitable."
+  },
+  {
+    "word": "predecessor",
+    "grade": 6,
+    "forms": [
+      "predecessor"
+    ],
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "Its predecessors were etched with the wisdom of ancients; its own etchings bear warnings of a future fraught with war.",
+        "card": {
+          "name": "Etched Champion",
+          "set": "Modern Masters 2015",
+          "image": "https://cards.scryfall.io/normal/front/3/0/30fe653b-956a-4e0e-981b-37e1a6b08c2c.jpg?1783938384",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "He became elder shaman when his predecessor was mysteriously struck by lightning on a cloudless day.",
+        "card": {
+          "name": "Storm Caller",
+          "set": "Core Set 2021",
+          "image": "https://cards.scryfall.io/normal/front/1/b/1b6d123c-c16d-43fa-b183-8a59c7e1a11e.jpg?1783930617",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "\"My predecessors taught me of duty and commitment. It seems they have more to teach.\"\n—Wendin, veteran cathar",
+        "card": {
+          "name": "Spectral Reserves",
+          "set": "Eldritch Moon",
+          "image": "https://cards.scryfall.io/normal/front/7/6/7618aa2d-d5b3-41e6-978f-2c8292f7f896.jpg?1783937508",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "one who comes before in order of time; especially : a person who has previously occupied a position or office to which another has succeeded.",
+    "example": "The employees are hoping that the new CEO is more labor-friendly than his _____.",
+    "exampleFull": "The employees are hoping that the new CEO is more labor-friendly than his predecessor."
+  },
+  {
+    "word": "reservoir",
+    "grade": 6,
+    "forms": [
+      "reservoir"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Myr Reservoir",
+        "card": {
+          "name": "Myr Reservoir",
+          "set": "Scars of Mirrodin",
+          "image": "https://cards.scryfall.io/normal/front/6/0/60678391-44b2-4525-94dc-ffc5a433b79b.jpg?1783941702",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Reservoir Kraken",
+        "card": {
+          "name": "Reservoir Kraken",
+          "set": "Streets of New Capenna",
+          "image": "https://cards.scryfall.io/normal/front/5/3/53cf9152-da16-4289-9a2d-331e7b9cb839.jpg?1783923140",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Reservoir Walker",
+        "card": {
+          "name": "Reservoir Walker",
+          "set": "Aether Revolt",
+          "image": "https://cards.scryfall.io/normal/front/8/a/8afe3be3-b0bc-4617-b4de-f60d14f1b91d.jpg?1783936720",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "a place where water is collected and kept in quantity for use when wanted.",
+    "example": "Because of the dry spell, the town _____ was only half full, and restrictions had to be imposed on water usage.",
+    "exampleFull": "Because of the dry spell, the town reservoir was only half full, and restrictions had to be imposed on water usage."
+  },
+  {
+    "word": "conscious",
+    "grade": 6,
+    "forms": [
+      "conscious"
+    ],
+    "cards": [
+      {
+        "match": "flavor",
+        "text": "\"I give them dreams so wondrous that they hesitate to return to the world of the conscious.\"\n—Garild, merfolk mage",
+        "card": {
+          "name": "Sleep",
+          "set": "Core Set 2019",
+          "image": "https://cards.scryfall.io/normal/front/e/0/e0c53e64-69cf-4296-8a1e-f8817f25c0b4.jpg?1783934580",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "One moment, conscious only of a sense of repose. The next moment, hearing the trudge of his own footsteps. He sighed and squinted into the glare ahead.",
+        "card": {
+          "name": "Debtors' Knell",
+          "set": "Commander 2021",
+          "image": "https://cards.scryfall.io/normal/front/c/9/c9618200-f4ea-4572-9f17-9db8b785982e.jpg?1783927526",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "flavor",
+        "text": "Poxwalkers are victims of the Walking Pox, a cruel virulence which rots the infected to death while keeping them conscious.",
+        "card": {
+          "name": "Poxwalkers",
+          "set": "Warhammer 40,000 Commander",
+          "image": "https://cards.scryfall.io/normal/front/c/a/ca79cd21-daaa-4a1c-bab5-cc4c783994ae.jpg?1783920914",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "adjective",
+    "definition": "mentally active : fully possessed of one’s mental faculties : awake.",
+    "example": "People told Oscar he passed out when the ball hit his head, but he said he had remained _____.",
+    "exampleFull": "People told Oscar he passed out when the ball hit his head, but he said he had remained conscious."
+  },
+  {
+    "word": "carrion",
+    "grade": 6,
+    "forms": [
+      "carrion"
+    ],
+    "cards": [
+      {
+        "match": "name",
+        "text": "Carrion",
+        "card": {
+          "name": "Carrion",
+          "set": "Mirage",
+          "image": "https://cards.scryfall.io/normal/front/9/e/9e6c7750-bc3b-4790-bc9d-88e2cf16881e.jpg?1783947097",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Carrion Imp",
+        "card": {
+          "name": "Carrion Imp",
+          "set": "Ravnica Allegiance",
+          "image": "https://cards.scryfall.io/normal/front/9/5/958caf1d-b159-4c27-8248-00c345f880be.jpg?1783933698",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "name",
+        "text": "Carrion Grub",
+        "card": {
+          "name": "Carrion Grub",
+          "set": "Duskmourn: House of Horror Commander",
+          "image": "https://cards.scryfall.io/normal/front/7/4/74228c50-01d4-4712-9b1d-9c6e8552051d.jpg?1783909622",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      }
+    ],
+    "pos": "noun",
+    "definition": "the dead and putrefying flesh of an animal.",
+    "example": "Vultures were picking over skunk and opossum _____ at the roadside.",
+    "exampleFull": "Vultures were picking over skunk and opossum carrion at the roadside."
+  },
+  {
+    "word": "piteously",
+    "grade": 6,
+    "forms": [
+      "piteously"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Mournful Zombie",
+          "set": "Apocalypse",
+          "image": "https://cards.scryfall.io/normal/front/9/b/9ba12fb1-de8c-46c6-b33f-e0580ed2a3ee.jpg?1783945349",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Weeping Angel",
+          "set": "Doctor Who",
+          "image": "https://cards.scryfall.io/normal/front/e/0/e0fd7b66-28f1-407b-bd60-6bcc577288cb.jpg?1783914619",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Wail of the Nim",
+          "set": "Mirrodin",
+          "image": "https://cards.scryfall.io/normal/front/a/8/a8c32faa-c6d1-418a-aed6-ccc5849daa1f.jpg?1783944544",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      }
+    ],
+    "pos": "adverb",
+    "definition": "in a manner deserving mercy or compassion.",
+    "example": "The kitten mewed _____ as its owner prepared a small bottle of formula for it.",
+    "exampleFull": "The kitten mewed piteously as its owner prepared a small bottle of formula for it."
+  },
+  {
+    "word": "elliptical",
+    "grade": 6,
+    "forms": [
+      "elliptical"
+    ],
+    "cards": [
+      {
+        "match": "theme",
+        "card": {
+          "name": "Orbital Plunge",
+          "set": "Edge of Eternities",
+          "image": "https://cards.scryfall.io/normal/front/2/d/2dc7cc17-5319-4694-99c6-8c56a0b40a44.jpg?1783905949",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Comet Storm",
+          "set": "Commander Legends",
+          "image": "https://cards.scryfall.io/normal/front/b/b/bb5f586d-6bf0-4590-ad73-2d46b2a45b1a.jpg?1783928714",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "card": {
+          "name": "Celestial Colonnade",
+          "set": "Ultimate Masters",
+          "image": "https://cards.scryfall.io/normal/front/4/c/4c830a99-595b-4aed-9f6b-85a78917f498.jpg?1783933759",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      }
+    ],
+    "pos": "adjective",
+    "definition": "of, relating to, or shaped like an elongated circle.",
+    "example": "Johannes Kepler figured out the mathematical formulas that describe the _____ orbits of the planets in our solar system.",
+    "exampleFull": "Johannes Kepler figured out the mathematical formulas that describe the elliptical orbits of the planets in our solar system."
+  }
+]
