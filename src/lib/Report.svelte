@@ -78,7 +78,7 @@
           {#each rows as r}
             <tr>
               <td class="word">{r.word}</td>
-              <td>{gradeOf[r.word]}</td>
+              <td>{gradeOf[r.word] === 'U' ? 'Unstudied' : gradeOf[r.word]}</td>
               <td class="bad">{r.wrong}</td>
               <td>{r.right}</td>
               <td>{fmt(r.last)}</td>

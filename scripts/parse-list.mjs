@@ -13,6 +13,7 @@ let grade = 0
 const gradeAt = rawLines.map((l) => {
   const m = l.trim().match(/^(Fifth|Sixth|Seventh|Eighth) Grade$/)
   if (m) grade = GRADES[m[1]]
+  if (/additional \(unstudied\) words/.test(l)) grade = 'U'
   return grade
 })
 

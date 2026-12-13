@@ -5,8 +5,9 @@
 
   const STORAGE_KEY = 'spelling-slides-done'
   const GRADES_KEY = 'spelling-slides-grades'
-  const ALL_GRADES = [5, 6, 7, 8]
-  const ordinal = { 5: '5th', 6: '6th', 7: '7th', 8: '8th' }
+  const ALL_GRADES = [5, 6, 7, 8, 'U']
+  const ordinal = { 5: '5th', 6: '6th', 7: '7th', 8: '8th', U: 'Unstudied' }
+  const gradeLabel = (g) => (g === 'U' ? 'Unstudied' : `Grade ${g}`)
 
   // Lowercase letters and digits only, so accents, spaces and hyphens never count against a speller.
   const normalize = (s) =>
@@ -315,7 +316,7 @@
       <section class="slide" class:revealed={phase === 'revealed'}>
         {#if phase === 'quiz'}
           <div class="quiz">
-            <p class="grade">Grade {current.grade}</p>
+            <p class="grade">{gradeLabel(current.grade)}</p>
             <button class="speaker" class:pulse={audioBlocked} onclick={() => speak(current.word)}>
               <span class="icon">&#128266;</span>
               {audioBlocked ? 'Tap to hear the word' : 'Hear it again'}
@@ -370,7 +371,7 @@
           </div>
 
           <div class="text-col">
-            <p class="grade">Grade {current.grade}</p>
+            <p class="grade">{gradeLabel(current.grade)}</p>
             <h1><span class="check">&#10003;</span> {current.word}</h1>
             {#if message}<p class="message good">{message}</p>{/if}
             <div class="clue reveal-clue">
