@@ -13,6 +13,7 @@ const words = JSON.parse(await readFile(new URL('../src/lib/words.json', import.
 const outDir = new URL('../public/audio/', import.meta.url).pathname
 await mkdir(outDir, { recursive: true })
 
+const slug = (w) => w.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '')
 const exists = (p) => access(p).then(() => true, () => false)
 
 async function viaOpenAI(word) {
@@ -43,7 +44,7 @@ async function viaElevenLabs(word) {
 }
 
 function viaSay(word, file) {
-  const tmp = join(tmpdir(), `${word}.aiff`)
+  const tmp = join(tmpdir(), `${slug(word)}.aiff`)
   execFileSync('say', ['-v', process.env.VOICE ?? 'Samantha', '-r', '130', '-o', tmp, word])
   execFileSync('afconvert', ['-f', 'm4af', '-d', 'aac', tmp, file])
   return rm(tmp)
@@ -54,7 +55,7 @@ console.log('provider:', provider)
 
 let made = 0
 for (const { word } of words) {
-  const base = join(outDir, word.toLowerCase())
+  const base = join(outDir, slug(word))
   if (!force && ((await exists(`${base}.mp3`)) || (await exists(`${base}.m4a`)))) continue
   // A new clip replaces any older one so the player never picks a stale file.
   await Promise.all([rm(`${base}.mp3`, { force: true }), rm(`${base}.m4a`, { force: true })])

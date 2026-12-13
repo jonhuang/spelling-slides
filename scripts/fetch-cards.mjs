@@ -1,23 +1,9 @@
-import { writeFile, mkdir } from 'node:fs/promises'
-
-const WORDS = {
-  5: ['Halloween', 'compromise', 'Japanese', 'bifocals', 'chisel', 'geologist', 'organism', 'atmosphere', 'truant', 'helium', 'chimpanzees', 'annoyance', 'concentrate', 'territory', 'albino', 'monorail', 'indigo', 'alphabetical', 'Oregon', 'prejudice', 'calico', 'cartridge', 'tortillas', 'fertilizer', 'synthetic'],
-  6: ['sorceress', 'salamanders', 'singularity', 'convertible', 'battalion', 'initiation', 'perimeter', 'materialize', 'meticulous', 'hypothermia', 'megahertz', 'arthritis', 'insurrection', 'pentathlete', 'fascism', 'predecessor', 'reservoir', 'conscious', 'carrion', 'piteously', 'elliptical'],
-}
-
-// Extra spellings to search for when the spelled word is a plural or has a variant.
-const ALT = {
-  chimpanzees: ['chimpanzee'],
-  salamanders: ['salamander'],
-  bifocals: ['bifocal'],
-  tortillas: ['tortilla'],
-  materialize: ['materialise', 'materialized', 'materializes'],
-  fertilizer: ['fertiliser'],
-  calico: ['calicos'],
-}
+import { readFile, writeFile, mkdir } from 'node:fs/promises'
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+// Same, but for Scryfall's regex syntax, where a literal space must be written \s.
+const escScry = (s) => esc(s).replace(/ /g, '\\s')
 
 async function scry(q, unique = 'cards') {
   const url = `https://api.scryfall.com/cards/search?q=${encodeURIComponent(q)}&unique=${unique}&order=edhrec`
@@ -27,7 +13,7 @@ async function scry(q, unique = 'cards') {
     res = await fetch(url, { headers: { 'User-Agent': 'SpellingSlides/1.0', Accept: 'application/json' } })
     if (res.status !== 429) break
   }
-  if (res.status === 404) return []
+  if (res.status === 404 || res.status === 400) return []
   if (!res.ok) throw new Error(`${res.status} for ${q}`)
   return (await res.json()).data
 }
@@ -53,11 +39,10 @@ function extract(card, field, re) {
   return null
 }
 
-async function findCards(word, max = 3) {
-  const forms = [word, ...(ALT[word.toLowerCase()] ?? [])]
+async function findCards(forms, max = 3) {
   const re = wordRegex(forms)
-  const alt = forms.map(esc).join('|')
-  const base = 'game:paper -is:funny -border:silver -st:memorabilia -st:token -t:token -t:card -is:oversized -layout:token -layout:double_faced_token -layout:emblem -layout:art_series -layout:planar -layout:scheme -layout:vanguard'
+  const alt = forms.map(escScry).join('|')
+  const base = 'game:paper -is:funny -border:silver -st:memorabilia -st:funny -st:token -t:token -t:card -is:oversized -layout:token -layout:double_faced_token -layout:emblem -layout:art_series -layout:planar -layout:scheme -layout:vanguard'
   const picks = []
   const seen = new Set()
   const add = (card, where, text) => {
@@ -85,16 +70,22 @@ async function findCards(word, max = 3) {
   return picks
 }
 
-const out = []
-for (const [grade, words] of Object.entries(WORDS)) {
-  for (const word of words) {
-    const forms = [word, ...(ALT[word.toLowerCase()] ?? [])]
-    const cards = await findCards(word)
-    console.log(`${word.padEnd(14)} ${cards.map((c) => `${c.match}:${c.card.name}`).join(' | ') || '-- none'}`)
-    out.push({ word, grade: Number(grade), forms, cards })
-  }
-}
+const entries = JSON.parse(await readFile(new URL('./list.json', import.meta.url), 'utf8'))
+const outPath = new URL('../src/lib/words.json', import.meta.url)
+const existing = await readFile(outPath, 'utf8').then(JSON.parse, () => [])
+const known = new Map(existing.map((w) => [w.word, w.cards ?? []]))
 
 await mkdir(new URL('../src/lib/', import.meta.url), { recursive: true })
-await writeFile(new URL('../src/lib/words.json', import.meta.url), JSON.stringify(out, null, 2))
+const out = []
+for (const entry of entries) {
+  let cards = known.get(entry.word)
+  if (!cards?.length) {
+    cards = await findCards(entry.forms)
+    console.log(`${entry.word.padEnd(16)} ${cards.map((c) => `${c.match}:${c.card.name}`).join(' | ') || '-- none'}`)
+  }
+  out.push({ ...entry, cards })
+  if (out.length % 10 === 0) await writeFile(outPath, JSON.stringify(out, null, 2))
+}
+
+await writeFile(outPath, JSON.stringify(out, null, 2))
 console.log(`\nWrote ${out.length} words, ${out.filter((w) => w.cards.length).length} with cards`)

@@ -4,7 +4,17 @@
   import { addLog } from './lib/log.js'
 
   const STORAGE_KEY = 'spelling-slides-done'
-  const ALSO_ACCEPT = { fertilizer: ['fertiliser'], materialize: ['materialise'] }
+  const GRADES_KEY = 'spelling-slides-grades'
+  const ALL_GRADES = [5, 6, 7, 8]
+  const ordinal = { 5: '5th', 6: '6th', 7: '7th', 8: '8th' }
+
+  // Lowercase letters and digits only, so accents, spaces and hyphens never count against a speller.
+  const normalize = (s) =>
+    s
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/[^a-z0-9]/g, '')
   const labels = { name: 'In the card name', text: 'In the rules text', flavor: 'In the flavor text' }
 
   const loadDone = () => {
@@ -15,7 +25,18 @@
     }
   }
 
+  const loadGrades = () => {
+    try {
+      const g = JSON.parse(localStorage.getItem(GRADES_KEY) ?? 'null')
+      const valid = Array.isArray(g) ? ALL_GRADES.filter((x) => g.includes(x)) : []
+      return valid.length ? valid : [5, 6]
+    } catch {
+      return [5, 6]
+    }
+  }
+
   let done = $state(loadDone())
+  let grades = $state(loadGrades())
   let current = $state(null)
   let choice = $state(null)
   let phase = $state('quiz') // 'quiz' | 'revealed' | 'complete'
@@ -28,16 +49,18 @@
   let inputEl = $state()
   let view = $state(location.hash === '#/report' ? 'report' : 'quiz')
 
-  const total = words.length
-  const remaining = $derived(words.filter((w) => !done.has(w.word)))
-  const pct = $derived(Math.round((done.size / total) * 100))
-  const g5 = $derived(words.filter((w) => w.grade === 5))
-  const g6 = $derived(words.filter((w) => w.grade === 6))
+  const active = $derived(words.filter((w) => grades.includes(w.grade)))
+  const total = $derived(active.length)
+  const remaining = $derived(active.filter((w) => !done.has(w.word)))
+  const doneCount = $derived(total - remaining.length)
+  const pct = $derived(Math.round((doneCount / total) * 100))
+  const groups = $derived(grades.map((g) => active.filter((w) => w.grade === g)))
+  const gradeCounts = Object.fromEntries(ALL_GRADES.map((g) => [g, words.filter((w) => w.grade === g).length]))
 
   const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
   function segments(text, forms) {
-    const re = new RegExp(`\\b(${forms.map(esc).join('|')})(?:s|es)?\\b`, 'gi')
+    const re = new RegExp(`(?<![\\p{L}\\p{N}])(${forms.map(esc).join('|')})(?:s|es)?(?![\\p{L}\\p{N}])`, 'giu')
     const out = []
     let last = 0
     for (const m of text.matchAll(re)) {
@@ -52,7 +75,7 @@
   let audio
   function speak(word) {
     audio?.pause()
-    const base = `${import.meta.env.BASE_URL}audio/${word.toLowerCase()}`
+    const base = `${import.meta.env.BASE_URL}audio/${normalize(word)}`
     const attempt = (exts) => {
       if (!exts.length) {
         if ('speechSynthesis' in window) speechSynthesis.speak(new SpeechSynthesisUtterance(word))
@@ -73,8 +96,8 @@
 
   // Aligns a guess against the answer; letters not in the longest common subsequence are mistakes.
   function diffGuess(guess, target) {
-    const a = guess.toLowerCase()
-    const b = target.toLowerCase()
+    const a = normalize(guess)
+    const b = normalize(target)
     const dp = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0))
     for (let i = 1; i <= a.length; i++)
       for (let j = 1; j <= b.length; j++)
@@ -84,35 +107,34 @@
     let j = b.length
     while (i > 0 || j > 0) {
       if (i > 0 && j > 0 && a[i - 1] === b[j - 1]) {
-        ops.push({ c: guess[i - 1], kind: 'ok' })
+        ops.push({ c: a[i - 1], kind: 'ok' })
         i--
         j--
       } else if (j > 0 && (i === 0 || dp[i][j - 1] >= dp[i - 1][j])) {
         ops.push({ c: '_', kind: 'missing' })
         j--
       } else {
-        ops.push({ c: guess[i - 1], kind: 'extra' })
+        ops.push({ c: a[i - 1], kind: 'extra' })
         i--
       }
     }
     return ops.reverse()
   }
 
-  function bestDiff(guess, word) {
-    const variants = [word, ...(ALSO_ACCEPT[word.toLowerCase()] ?? [])]
+  function bestDiff(guess, variants) {
     const score = (ops) => ops.filter((o) => o.kind !== 'ok').length
     return variants.map((v) => diffGuess(guess, v)).sort((x, y) => score(x) - score(y))[0]
   }
 
   // While typing, align the guess to the best-fitting prefix of the answer so
   // letters aren't matched against the end of the word that hasn't been typed yet.
-  function liveDiff(guess, word) {
-    const variants = [word, ...(ALSO_ACCEPT[word.toLowerCase()] ?? [])]
+  function liveDiff(guess, variants) {
     const score = (ops) => ops.filter((o) => o.kind !== 'ok').length
     let best = null
     for (const v of variants) {
-      for (let k = 0; k <= v.length; k++) {
-        const ops = diffGuess(guess, v.slice(0, k))
+      const t = normalize(v)
+      for (let k = 0; k <= t.length; k++) {
+        const ops = diffGuess(guess, t.slice(0, k))
         if (!best || score(ops) < score(best)) best = ops
       }
     }
@@ -153,8 +175,7 @@
     const typed = guess.trim()
     if (!typed) return
     const word = current.word
-    const ok = [word, ...(ALSO_ACCEPT[word.toLowerCase()] ?? [])].map((s) => s.toLowerCase())
-    if (ok.includes(typed.toLowerCase())) {
+    if (current.accept.some((v) => normalize(v) === normalize(typed))) {
       if (!done.has(word)) {
         done = new Set([...done, word])
         localStorage.setItem(STORAGE_KEY, JSON.stringify([...done]))
@@ -166,13 +187,24 @@
     } else {
       addLog({ word, kind: 'wrong', guess: typed })
       misses++
-      tries.push(bestDiff(typed, word))
+      tries.push(bestDiff(typed, current.accept))
       guess = ''
       shake = true
       setTimeout(() => (shake = false), 400)
       message = 'Not quite. Look at the red letters, then type it again.'
       speak(word)
     }
+  }
+
+  function toggleGrade(g) {
+    if (grades.includes(g)) {
+      if (grades.length === 1) return
+      grades = grades.filter((x) => x !== g)
+    } else {
+      grades = ALL_GRADES.filter((x) => x === g || grades.includes(x))
+    }
+    localStorage.setItem(GRADES_KEY, JSON.stringify(grades))
+    if (!current || !grades.includes(current.grade) || phase === 'complete') next()
   }
 
   function reset() {
@@ -207,7 +239,7 @@
   // Live marking of the typed letters; letters not typed yet aren't shown as missing.
   const live = $derived.by(() => {
     if (!current || misses < 1) return []
-    const ops = liveDiff(guess, current.word)
+    const ops = liveDiff(guess, current.accept)
     while (ops.length && ops.at(-1).kind === 'missing') ops.pop()
     return ops
   })
@@ -224,15 +256,28 @@
 <main>
   <header>
     <div class="progress">
+      <div class="grades" role="group" aria-label="Grades to practice">
+        {#each ALL_GRADES as g}
+          <button
+            class="chip"
+            class:on={grades.includes(g)}
+            aria-pressed={grades.includes(g)}
+            disabled={grades.length === 1 && grades.includes(g)}
+            onclick={() => toggleGrade(g)}
+          >
+            {ordinal[g]} <span class="n">{gradeCounts[g]}</span>
+          </button>
+        {/each}
+      </div>
       <div class="progress-top">
-        <strong>{done.size} of {total} words revealed</strong>
+        <strong>{doneCount} of {total} words revealed</strong>
         <span class="muted">
-          {#if remaining.length === 0}All done!{:else if done.size === 0}Spell a word to reveal your first card{:else if pct >= 50}{remaining.length} to go, keep it up!{:else}{remaining.length} to go{/if}
+          {#if remaining.length === 0}All done!{:else if doneCount === 0}Spell a word to reveal your first card{:else if pct >= 50}{remaining.length} to go, keep it up!{:else}{remaining.length} to go{/if}
         </span>
       </div>
       <div class="bar"><div class="fill" style="width: {pct}%"></div></div>
       <div class="dots">
-        {#each [g5, g6] as group}
+        {#each groups as group}
           <div class="group">
             {#each group as w}
               <button
@@ -262,7 +307,7 @@
   {#if phase === 'complete'}
     <section class="finish">
       <h1>You spelled all {total} words!</h1>
-      <p class="muted">Every card is revealed. Go back through them any time with the dots above.</p>
+      <p class="muted">Every card is revealed. Go back through them any time with the dots above{#if grades.length < ALL_GRADES.length}, or turn on another grade to keep going{/if}.</p>
       <button class="primary" onclick={reset}>Play again</button>
     </section>
   {:else if current}
@@ -389,6 +434,31 @@
   .progress {
     flex: 1;
     max-width: 760px;
+  }
+  .grades {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+  }
+  .chip {
+    padding: 0.3rem 0.9rem;
+  }
+  .chip .n {
+    color: #6b7090;
+    font-size: 0.85em;
+    margin-left: 0.2rem;
+  }
+  .chip.on {
+    background: #f5c542;
+    border-color: #f5c542;
+    color: #1a1a1a;
+    font-weight: 600;
+  }
+  .chip.on .n {
+    color: #5a4a10;
+  }
+  .chip:disabled {
+    cursor: default;
   }
   .progress-top {
     display: flex;
