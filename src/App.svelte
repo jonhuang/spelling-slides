@@ -399,7 +399,7 @@
             <p class="grade">{gradeLabel(current.grade)}</p>
             <h1><span class="check">&#10003;</span> {current.word}</h1>
             {#if message}<p class="message good">{message}</p>{/if}
-            <div class="clue reveal-clue">
+            <div class="clue reveal-clue after">
               <p class="def"><em>{current.pos}</em> &ndash; {current.definition}</p>
               <p class="ex">
                 {#each segments(current.exampleFull, current.forms) as s}
@@ -409,24 +409,24 @@
             </div>
 
             {#if choice.match === 'theme'}
-              <p class="match">No Magic card uses this word. Here's one with a similar feel:</p>
-              <h2>{choice.card.name}</h2>
+              <p class="match after">No Magic card uses this word. Here's one with a similar feel:</p>
+              <h2 class="after">{choice.card.name}</h2>
             {:else}
-              <p class="match">{labels[choice.match]}</p>
-              <h2>
+              <p class="match after">{labels[choice.match]}</p>
+              <h2 class="after">
                 {#each segments(choice.card.name, current.forms) as s}
                   {#if s.hit}<mark>{s.t}</mark>{:else}{s.t}{/if}
                 {/each}
               </h2>
               {#if choice.match !== 'name'}
-                <blockquote class:flavor={choice.match === 'flavor'}>
+                <blockquote class="after" class:flavor={choice.match === 'flavor'}>
                   {#each segments(choice.text, current.forms) as s}
                     {#if s.hit}<mark>{s.t}</mark>{:else}{s.t}{/if}
                   {/each}
                 </blockquote>
               {/if}
             {/if}
-            <p class="set">{choice.card.set}</p>
+            <p class="set after">{choice.card.set}</p>
             <button class="primary big" onclick={next}>{nextLabel} &rarr;</button>
           </div>
         {/if}
@@ -445,6 +445,7 @@
 <style>
   main {
     min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     flex-direction: column;
     padding: 1.5rem 2rem;
@@ -777,6 +778,12 @@
   }
   .text-col {
     max-width: 640px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .text-col .big {
+    order: 99;
   }
   .grade {
     margin: 0;
@@ -786,7 +793,8 @@
     font-size: 0.8rem;
   }
   h1 {
-    font-size: clamp(3rem, 8vw, 6rem);
+    overflow-wrap: anywhere;
+    font-size: clamp(2.2rem, 8vw, 6rem);
     margin: 0.2rem 0 1rem;
     line-height: 1;
   }
@@ -837,9 +845,109 @@
     gap: 1rem;
   }
   @media (max-width: 800px) {
+    main {
+      padding: 0.8rem;
+      gap: 0.8rem;
+    }
+    /* Action first, navigation (grades, progress, dots) below it. */
+    header {
+      order: 9;
+      flex-wrap: wrap;
+      border-top: 1px solid #25283a;
+      padding-top: 0.8rem;
+    }
+    .progress {
+      flex-basis: 100%;
+    }
+    .grades {
+      flex-wrap: wrap;
+    }
+    .slide {
+      grid-template-columns: minmax(0, 1fr);
+      align-items: start;
+      justify-items: stretch;
+    }
     .slide.revealed {
-      grid-template-columns: 1fr;
-      gap: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .quiz {
+      width: 100%;
+      gap: 0.7rem;
+    }
+    .quiz > * {
+      order: 5;
+    }
+    .quiz > .grade,
+    .quiz > .retry-tag {
+      order: 0;
+    }
+    .quiz > .speaker {
+      order: 1;
+    }
+    .quiz > form {
+      order: 2;
+    }
+    .quiz > .live {
+      order: 3;
+    }
+    .quiz > .message,
+    .quiz > .hint {
+      order: 4;
+    }
+    .quiz > .clue {
+      order: 6;
+    }
+    .quiz > .tries {
+      order: 7;
+    }
+    .speaker {
+      font-size: 1.15rem;
+      padding: 0.7rem 1.4rem;
+    }
+    form {
+      width: 100%;
+    }
+    input {
+      flex: 1 1 0;
+      min-width: 0;
+      width: 0;
+      font-size: 1.6rem;
+    }
+    form .primary {
+      min-width: 5.5rem;
+      font-size: 1.1rem;
+    }
+    .live {
+      font-size: 1.6rem;
+    }
+    .tries {
+      font-size: 1.3rem;
+    }
+    .clue {
+      max-width: none;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .text-col {
+      display: contents;
+    }
+    .text-col .big {
+      order: 1;
+      margin: 0.4rem 0;
+      width: 100%;
+    }
+    .card-col {
+      order: 2;
+      max-width: 320px;
+      margin: 0.4rem auto;
+    }
+    .text-col > .after {
+      order: 3;
+    }
+    .reveal-clue {
+      margin-bottom: 0;
     }
   }
 </style>
