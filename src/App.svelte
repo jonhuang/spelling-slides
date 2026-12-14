@@ -4,6 +4,7 @@
   import { addLog } from './lib/log.js'
 
   const STORAGE_KEY = 'spelling-slides-done'
+  const MISSED_KEY = 'spelling-slides-missed'
   const GRADES_KEY = 'spelling-slides-grades'
   const ALL_GRADES = [5, 6, 7, 8, 'U']
   const ordinal = { 5: '5th', 6: '6th', 7: '7th', 8: '8th', U: 'Unstudied' }
@@ -18,9 +19,9 @@
       .replace(/[^a-z0-9]/g, '')
   const labels = { name: 'In the card name', text: 'In the rules text', flavor: 'In the flavor text' }
 
-  const loadDone = () => {
+  const loadSet = (key) => {
     try {
-      return new Set(JSON.parse(localStorage.getItem(STORAGE_KEY) ?? '[]'))
+      return new Set(JSON.parse(localStorage.getItem(key) ?? '[]'))
     } catch {
       return new Set()
     }
@@ -36,7 +37,9 @@
     }
   }
 
-  let done = $state(loadDone())
+  let done = $state(loadSet(STORAGE_KEY))
+  // Words missed on the first pass; they get a retry round before the finish screen.
+  let missed = $state(loadSet(MISSED_KEY))
   let grades = $state(loadGrades())
   let current = $state(null)
   let choice = $state(null)
@@ -54,6 +57,8 @@
   const total = $derived(active.length)
   const remaining = $derived(active.filter((w) => !done.has(w.word)))
   const doneCount = $derived(total - remaining.length)
+  const retryList = $derived(active.filter((w) => missed.has(w.word)))
+  const retrying = $derived(remaining.length === 0 && retryList.length > 0)
   const pct = $derived(Math.round((doneCount / total) * 100))
   const groups = $derived(grades.map((g) => active.filter((w) => w.grade === g)))
   const gradeCounts = Object.fromEntries(ALL_GRADES.map((g) => [g, words.filter((w) => w.grade === g).length]))
@@ -156,12 +161,13 @@
   }
 
   function next() {
-    if (remaining.length === 0) {
+    const source = remaining.length ? remaining : retryList
+    if (source.length === 0) {
       phase = 'complete'
       current = null
       return
     }
-    const pool = remaining.length > 1 ? remaining.filter((w) => w !== current) : remaining
+    const pool = source.length > 1 ? source.filter((w) => w !== current) : source
     startWord(pool[Math.floor(Math.random() * pool.length)])
   }
 
@@ -180,6 +186,9 @@
       if (!done.has(word)) {
         done = new Set([...done, word])
         localStorage.setItem(STORAGE_KEY, JSON.stringify([...done]))
+      } else if (missed.has(word)) {
+        missed = new Set([...missed].filter((m) => m !== word))
+        localStorage.setItem(MISSED_KEY, JSON.stringify([...missed]))
       }
       addLog({ word, kind: 'right', misses })
       const caps = /^[A-Z]/.test(word) && typed[0] !== typed[0].toUpperCase()
@@ -187,6 +196,10 @@
       phase = 'revealed'
     } else {
       addLog({ word, kind: 'wrong', guess: typed })
+      if (!missed.has(word)) {
+        missed = new Set([...missed, word])
+        localStorage.setItem(MISSED_KEY, JSON.stringify([...missed]))
+      }
       misses++
       tries.push(bestDiff(typed, current.accept))
       guess = ''
@@ -212,6 +225,8 @@
     if (!confirm('Start over and clear all progress?')) return
     done = new Set()
     localStorage.removeItem(STORAGE_KEY)
+    missed = new Set()
+    localStorage.removeItem(MISSED_KEY)
     next()
   }
 
@@ -246,7 +261,11 @@
   })
 
   const nextLabel = $derived(
-    phase === 'revealed' ? (remaining.length === 0 ? 'Finish' : 'Next word') : 'Skip for now',
+    phase === 'revealed'
+      ? remaining.length === 0 && retryList.length === 0
+        ? 'Finish'
+        : 'Next word'
+      : 'Skip for now',
   )
 
   next()
@@ -271,10 +290,15 @@
         {/each}
       </div>
       <div class="progress-top">
+        {#if retrying}
+          <strong>Retry round: {retryList.length} missed {retryList.length === 1 ? 'word' : 'words'} left</strong>
+          <span class="muted">Spell each one correctly to finish</span>
+        {:else}
         <strong>{doneCount} of {total} words revealed</strong>
         <span class="muted">
           {#if remaining.length === 0}All done!{:else if doneCount === 0}Spell a word to reveal your first card{:else if pct >= 50}{remaining.length} to go, keep it up!{:else}{remaining.length} to go{/if}
         </span>
+        {/if}
       </div>
       <div class="bar"><div class="fill" style="width: {pct}%"></div></div>
       <div class="dots">
@@ -317,6 +341,7 @@
         {#if phase === 'quiz'}
           <div class="quiz">
             <p class="grade">{gradeLabel(current.grade)}</p>
+            {#if retrying}<p class="retry-tag">Retry: you missed this one the first time</p>{/if}
             <button class="speaker" class:pulse={audioBlocked} onclick={() => speak(current.word)}>
               <span class="icon">&#128266;</span>
               {audioBlocked ? 'Tap to hear the word' : 'Hear it again'}
@@ -460,6 +485,14 @@
   }
   .chip:disabled {
     cursor: default;
+  }
+  .retry-tag {
+    margin: 0;
+    color: #ffb36b;
+    background: rgba(255, 179, 107, 0.12);
+    border-radius: 999px;
+    padding: 0.2rem 0.9rem;
+    font-size: 0.9rem;
   }
   .progress-top {
     display: flex;
