@@ -147,11 +147,15 @@
     return best
   }
 
-  const pickCard = (w) => w.cards[Math.floor(Math.random() * w.cards.length)]
+  // Bonus rare/mythic cards are only in the pool after a clean spell.
+  function pickCard(w, clean) {
+    const pool = clean ? w.cards : w.cards.filter((c) => !c.bonus)
+    return pool[Math.floor(Math.random() * pool.length)]
+  }
 
   function startWord(w) {
     current = w
-    choice = pickCard(w)
+    choice = pickCard(w, false)
     phase = 'quiz'
     guess = ''
     misses = 0
@@ -173,7 +177,7 @@
 
   function review(w) {
     current = w
-    choice = pickCard(w)
+    choice = pickCard(w, !missed.has(w.word))
     phase = 'revealed'
   }
 
@@ -183,10 +187,11 @@
     if (!typed) return
     const word = current.word
     if (current.accept.some((v) => normalize(v) === normalize(typed))) {
+      choice = pickCard(current, misses === 0 && (!missed.has(word) || done.has(word)))
       if (!done.has(word)) {
         done = new Set([...done, word])
         localStorage.setItem(STORAGE_KEY, JSON.stringify([...done]))
-      } else if (missed.has(word)) {
+      } else if (misses === 0 && missed.has(word)) {
         missed = new Set([...missed].filter((m) => m !== word))
         localStorage.setItem(MISSED_KEY, JSON.stringify([...missed]))
       }
@@ -307,10 +312,11 @@
             {#each group as w}
               <button
                 class="dot"
-                class:on={done.has(w.word)}
+                class:on={done.has(w.word) && !missed.has(w.word)}
+                class:retry={done.has(w.word) && missed.has(w.word)}
                 class:cur={current?.word === w.word}
                 disabled={!done.has(w.word)}
-                title={done.has(w.word) ? w.word : '?'}
+                title={done.has(w.word) ? (missed.has(w.word) ? `${w.word} (spell it right once more)` : w.word) : '?'}
                 onclick={() => review(w)}
                 aria-label={done.has(w.word) ? w.word : 'not yet revealed'}
               ></button>
@@ -427,6 +433,7 @@
               {/if}
             {/if}
             <p class="set after">{choice.card.set}</p>
+            {#if choice.bonus}<p class="bonus after" class:mythic={choice.rarity === 'mythic'}>&#9733; Bonus {choice.rarity === 'mythic' ? 'mythic rare' : 'rare'} for spelling it right the first time</p>{/if}
             <button class="primary big" onclick={next}>{nextLabel} &rarr;</button>
           </div>
         {/if}
@@ -537,6 +544,10 @@
   }
   .dot.on {
     background: #f5c542;
+    cursor: pointer;
+  }
+  .dot.retry {
+    background: #a67cff;
     cursor: pointer;
   }
   .dot.cur {
@@ -826,6 +837,14 @@
   .set {
     color: #6b7090;
     margin: 0;
+  }
+  .bonus {
+    margin: 0.4rem 0 0;
+    color: #f5c542;
+    font-size: 0.9rem;
+  }
+  .bonus.mythic {
+    color: #ff9f43;
   }
   mark {
     background: #f5c542;
