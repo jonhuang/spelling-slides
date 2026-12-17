@@ -1,7 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises'
 
-// Two bonus rare/mythic cards per 5th and 6th grade word, shown only after a first-try spelling.
-const GRADES = [5, 6]
+// Two bonus rare/mythic cards per 5th, 6th and 8th grade word, shown only after a first-try spelling.
+const GRADES = [5, 6, 8]
 const NEED = 2
 const RARE = '(r:rare or r:mythic)'
 

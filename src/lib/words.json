@@ -4716,6 +4716,32 @@
           "layout": "normal",
           "setType": "commander"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Noxious Gearhulk",
+          "set": "Tarkir: Dragonstorm Commander",
+          "image": "https://cards.scryfall.io/normal/front/2/8/289c11b7-a460-4a2f-b11a-e1ba54bd1f34.jpg?1783907084",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Toxic Deluge",
+          "set": "Star Trek Commander",
+          "image": "https://cards.scryfall.io/normal/front/1/d/1df2c2a6-94a9-4365-9bd5-dd5f2854c562.jpg?1793023039",
+          "layout": "normal",
+          "setType": "commander"
+        }
       }
     ]
   },
@@ -4766,6 +4792,32 @@
           "layout": "normal",
           "setType": "core"
         }
+      },
+      {
+        "match": "flavor",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": "\"It's easy to cry 'For glory!' and charge those who disagree with you. But it takes finesse to turn enemies into allies rather than corpses.\"",
+        "card": {
+          "name": "Will, Scion of Peace",
+          "set": "Wilds of Eldraine",
+          "image": "https://cards.scryfall.io/normal/front/1/6/162088ea-5f99-4244-9427-2fdfb2168fc3.jpg?1783915068",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "flavor",
+        "bonus": true,
+        "rarity": "rare",
+        "text": "\"This is a situation that requires tact and finesse. Fortunately, I am blessed with both!\"",
+        "card": {
+          "name": "The Sixth Doctor",
+          "set": "Doctor Who",
+          "image": "https://cards.scryfall.io/normal/front/c/0/c045ccb2-28d1-4bbe-9feb-3e86988fd24d.jpg?1783914622",
+          "layout": "normal",
+          "setType": "commander"
+        }
       }
     ]
   },
@@ -4813,6 +4865,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Weaver of Harmony",
+          "set": "Kamigawa: Neon Dynasty",
+          "image": "https://cards.scryfall.io/normal/front/d/1/d1682673-e947-44e2-b9c9-cbcb9a16892b.jpg?1783923838",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Pattern of Rebirth",
+          "set": "Ultimate Masters",
+          "image": "https://cards.scryfall.io/normal/front/c/0/c0e34219-9fd9-4f11-a244-670fb75ef938.jpg?1783933788",
+          "layout": "normal",
+          "setType": "masters"
+        }
       }
     ]
   },
@@ -4857,6 +4935,32 @@
           "name": "Pop Quiz",
           "set": "Strixhaven: School of Mages",
           "image": "https://cards.scryfall.io/normal/front/d/1/d16892d8-9d10-45de-ab79-0e645c4b5588.jpg?1783927376",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Professor Onyx",
+          "set": "Duskmourn: House of Horror Commander",
+          "image": "https://cards.scryfall.io/normal/front/b/8/b8d8e608-6de4-4b90-aeb7-d060d1f44844.jpg?1783909616",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Mavinda, Students' Advocate",
+          "set": "Strixhaven: School of Mages",
+          "image": "https://cards.scryfall.io/normal/front/8/b/8b3d521f-31cd-4bd2-b6b6-771c79252789.jpg?1783927388",
           "layout": "normal",
           "setType": "expansion"
         }
@@ -4906,6 +5010,32 @@
           "image": "https://cards.scryfall.io/normal/front/6/6/665a1bd1-db82-4db9-af7d-af161d31a696.jpg?1783903803",
           "layout": "normal",
           "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Humility",
+          "set": "Tempest",
+          "image": "https://cards.scryfall.io/normal/front/a/2/a2fb7128-806b-4148-80fe-eb967f248021.jpg?1783946664",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Meekstone",
+          "set": "Seventh Edition",
+          "image": "https://cards.scryfall.io/normal/front/0/a/0a691664-9275-4b89-a8e3-b99c88717ffb.jpg?1783945387",
+          "layout": "normal",
+          "setType": "core"
         }
       }
     ]
@@ -4957,6 +5087,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Enigma Sphinx",
+          "set": "Commander 2018",
+          "image": "https://cards.scryfall.io/normal/front/4/0/40b62ed0-356c-4552-b76d-48ff54410e70.jpg?1783934275",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Sphinx of Jwar Isle",
+          "set": "Commander 2018",
+          "image": "https://cards.scryfall.io/normal/front/a/3/a38387c9-cee0-4ec1-800a-877d6a7edc2d.jpg?1783934305",
+          "layout": "normal",
+          "setType": "commander"
+        }
       }
     ]
   },
@@ -5001,6 +5157,32 @@
           "name": "Unified Front",
           "set": "Battle for Zendikar",
           "image": "https://cards.scryfall.io/normal/front/5/3/53472387-6909-462e-8183-02fd1d45126e.jpg?1783938214",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Mirror Entity",
+          "set": "Outlaws of Thunder Junction Commander",
+          "image": "https://cards.scryfall.io/normal/front/f/2/f2a3107d-bb96-45c6-97ac-b6c6b84cbad4.jpg?1783911947",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Hallowed Fountain",
+          "set": "Star Trek",
+          "image": "https://cards.scryfall.io/normal/front/b/7/b7285986-7e08-4969-86ef-452dc5bfdd9f.jpg?1784036830",
           "layout": "normal",
           "setType": "expansion"
         }
@@ -5054,6 +5236,32 @@
           "layout": "transform",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Jace, Vryn's Prodigy // Jace, Telepath Unbound",
+          "set": "Magic Origins",
+          "image": "https://cards.scryfall.io/normal/front/0/2/02d6d693-f1f3-4317-bcc0-c21fa8490d38.jpg?1783938353",
+          "layout": "transform",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Experimental Frenzy",
+          "set": "Guilds of Ravnica",
+          "image": "https://cards.scryfall.io/normal/front/4/b/4b8f32e2-5dc8-4f1b-8a69-d3ae06378ed8.jpg?1783934164",
+          "layout": "normal",
+          "setType": "expansion"
+        }
       }
     ]
   },
@@ -5081,6 +5289,32 @@
           "image": "https://cards.scryfall.io/normal/front/0/a/0adbb4b2-a142-48da-8f4b-fa91529dbac4.jpg?1789556706",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Tidespout Tyrant",
+          "set": "Ravnica Remastered",
+          "image": "https://cards.scryfall.io/normal/front/d/b/db68f47b-f49a-4978-acdd-453ecfb948da.jpg?1783913330",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Stormsurge Kraken",
+          "set": "Commander Masters",
+          "image": "https://cards.scryfall.io/normal/front/5/2/525d742f-dadb-4a59-b70d-3b328bf99cca.jpg?1783915688",
+          "layout": "normal",
+          "setType": "masters"
         }
       }
     ]
@@ -5129,6 +5363,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Mind's Eye",
+          "set": "Battlebond",
+          "image": "https://cards.scryfall.io/normal/front/5/a/5a0e1ef4-fdb1-42bd-8e46-ba84cf850939.jpg?1783934789",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Future Sight",
+          "set": "Modern Horizons",
+          "image": "https://cards.scryfall.io/normal/front/6/3/639cb483-ffe2-4abc-a050-5cdc8aebd5a2.jpg?1783933144",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
       }
     ]
   },
@@ -5167,6 +5427,32 @@
           "image": "https://cards.scryfall.io/normal/front/1/5/159d476e-2f20-4f9b-adfd-9c541dc3e199.jpg?1783932979",
           "layout": "normal",
           "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Chandra, Torch of Defiance",
+          "set": "Reality Fracture",
+          "image": "https://cards.scryfall.io/normal/front/4/0/40cb22c8-cb03-45c9-bb0e-b8cabdcc43cd.jpg?1788329325",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Embercleave",
+          "set": "Throne of Eldraine",
+          "image": "https://cards.scryfall.io/normal/front/a/a/aaae15dd-11b6-4421-99e9-365c7fe4a5d6.jpg?1783932625",
+          "layout": "normal",
+          "setType": "expansion"
         }
       }
     ]
@@ -5214,6 +5500,32 @@
           "image": "https://cards.scryfall.io/normal/front/6/2/627805a0-535f-4cba-8176-a4de290b9c15.jpg?1783946301",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Sword of Fire and Ice",
+          "set": "Double Masters",
+          "image": "https://cards.scryfall.io/normal/front/2/6/2626d4c9-fcef-4057-a154-7d987a4a4b84.jpg?1783930092",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Stoneforge Mystic",
+          "set": "Double Masters",
+          "image": "https://cards.scryfall.io/normal/front/4/d/4d3473d0-b46f-41f5-ac1e-ba217f7747d4.jpg?1783930209",
+          "layout": "normal",
+          "setType": "masters"
         }
       }
     ]
@@ -5265,6 +5577,32 @@
           "layout": "normal",
           "setType": "commander"
         }
+      },
+      {
+        "match": "name",
+        "bonus": true,
+        "rarity": "rare",
+        "text": "Phantasmal Sphere",
+        "card": {
+          "name": "Phantasmal Sphere",
+          "set": "Alliances",
+          "image": "https://cards.scryfall.io/normal/front/a/8/a84617c7-c70a-497c-b834-3d98346180cf.jpg?1783947194",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Vesuvan Doppelganger",
+          "set": "Summer Magic / Edgar",
+          "image": "https://cards.scryfall.io/normal/front/9/2/92808879-895f-4e65-854c-2c92f170a1e3.jpg?1783948001",
+          "layout": "normal",
+          "setType": "core"
+        }
       }
     ]
   },
@@ -5312,6 +5650,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Grief",
+          "set": "Modern Horizons 2",
+          "image": "https://cards.scryfall.io/normal/front/e/6/e6befbc4-1320-4f26-bd9f-b1814fedda10.jpg?1783926861",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Liliana of the Veil",
+          "set": "Innistrad Remastered",
+          "image": "https://cards.scryfall.io/normal/front/e/f/efbb7256-9337-4183-8bda-a419f3f2c501.jpg?1783907977",
+          "layout": "normal",
+          "setType": "masters"
+        }
       }
     ]
   },
@@ -5340,6 +5704,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Ishkanah, Grafwidow",
+          "set": "Duskmourn: House of Horror Commander",
+          "image": "https://cards.scryfall.io/normal/front/2/a/2a61bad1-f212-4d9b-8422-8ec548b8155c.jpg?1783909603",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Shelob, Child of Ungoliant",
+          "set": "The Lord of the Rings: Tales of Middle-earth",
+          "image": "https://cards.scryfall.io/normal/front/a/1/a14c4b29-3363-45ce-9190-0f79e1a0ef7f.jpg?1783916243",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
       }
     ]
   },
@@ -5367,6 +5757,32 @@
           "image": "https://cards.scryfall.io/normal/front/6/7/671c94c1-df52-4985-ad78-3e1c9c78df18.jpg?1783933659",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Vampire Nocturnus",
+          "set": "Magic 2013",
+          "image": "https://cards.scryfall.io/normal/front/8/d/8daccbbb-6600-4467-810f-277f01a11771.jpg?1783940488",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Sphinx of Uthuun",
+          "set": "Commander Legends",
+          "image": "https://cards.scryfall.io/normal/front/5/b/5bd5cd33-20e2-4063-b422-2bde13021888.jpg?1783928716",
+          "layout": "normal",
+          "setType": "draft_innovation"
         }
       }
     ]
@@ -5416,6 +5832,32 @@
           "name": "Thought Monitor",
           "set": "Edge of Eternities Commander",
           "image": "https://cards.scryfall.io/normal/front/1/8/18a6ea89-417c-4ee0-a410-8a0067b92967.jpg?1783906042",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "text",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nDraw two cards.",
+        "card": {
+          "name": "Thoughtcast",
+          "set": "Special Guests",
+          "image": "https://cards.scryfall.io/normal/front/0/f/0f9a3f71-d03c-4f32-bd9d-95a1d91c2ff5.jpg?1783907687",
+          "layout": "normal",
+          "setType": "masterpiece"
+        }
+      },
+      {
+        "match": "text",
+        "bonus": true,
+        "rarity": "rare",
+        "text": "Lifelink\nEnchantment spells you cast have affinity for Auras. (They cost {1} less to cast for each Aura you control.)\nWhenever you cast an Aura spell that targets a modified permanent you control, draw a card. (Equipment, Auras you control, and counters are modifications.)",
+        "card": {
+          "name": "Pearl-Ear, Imperial Advisor",
+          "set": "Secrets of Strixhaven Commander",
+          "image": "https://cards.scryfall.io/normal/front/7/e/7e8d6bc1-4609-4802-a4b6-7e75fdae186c.jpg?1783903804",
           "layout": "normal",
           "setType": "commander"
         }
@@ -5469,6 +5911,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Inferno Titan",
+          "set": "The Hobbit Eternal",
+          "image": "https://cards.scryfall.io/normal/front/f/8/f839aadb-084e-4ddc-ba62-d654a695cc6b.jpg?1785497564",
+          "layout": "normal",
+          "setType": "eternal"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Fiery Confluence",
+          "set": "Avatar: The Last Airbender Eternal",
+          "image": "https://cards.scryfall.io/normal/front/8/5/85d431c2-e4fa-426d-83cb-ecb782e7e87d.jpg?1783904804",
+          "layout": "normal",
+          "setType": "eternal"
+        }
       }
     ]
   },
@@ -5519,6 +5987,32 @@
           "layout": "normal",
           "setType": "commander"
         }
+      },
+      {
+        "match": "name",
+        "bonus": true,
+        "rarity": "rare",
+        "text": "Embodiment of Agonies",
+        "card": {
+          "name": "Embodiment of Agonies",
+          "set": "Core Set 2020",
+          "image": "https://cards.scryfall.io/normal/front/7/7/77972745-8689-4733-9a9d-39ae9d6273a2.jpg?1783932995",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "flavor",
+        "bonus": true,
+        "rarity": "rare",
+        "text": "He is the roaring hurricane, the earthquake's sundering fury, the embodiment of wild, untamable power.",
+        "card": {
+          "name": "Etali, Primal Storm",
+          "set": "Foundations",
+          "image": "https://cards.scryfall.io/normal/front/9/f/9f30943b-f739-49eb-bafb-fec6614a0c5e.jpg?1783909024",
+          "layout": "normal",
+          "setType": "core"
+        }
       }
     ]
   },
@@ -5565,6 +6059,32 @@
           "image": "https://cards.scryfall.io/normal/front/e/2/e2715851-9def-42a0-bed4-0923e599e19a.jpg?1783939763",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Sulfuric Vortex",
+          "set": "Dominaria Remastered",
+          "image": "https://cards.scryfall.io/normal/front/3/2/3253a624-50cc-4a8a-9b0c-9902aa53775f.jpg?1783918451",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Furnace of Rath",
+          "set": "Planechase",
+          "image": "https://cards.scryfall.io/normal/front/d/7/d7f0e720-3c32-4040-b663-7f99ad5bc810.jpg?1783942323",
+          "layout": "normal",
+          "setType": "planechase"
         }
       }
     ]
@@ -5614,6 +6134,32 @@
           "layout": "normal",
           "setType": "commander"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Kiora, the Crashing Wave",
+          "set": "Duel Decks: Elspeth vs. Kiora",
+          "image": "https://cards.scryfall.io/normal/front/0/c/0c5c6b15-b72d-4341-92c2-7469210452da.jpg?1783938631",
+          "layout": "normal",
+          "setType": "duel_deck"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Thassa, God of the Sea",
+          "set": "The Lost Caverns of Ixalan Commander",
+          "image": "https://cards.scryfall.io/normal/front/9/f/9f9db424-e668-48b4-b275-7b35be4e1bf8.jpg?1783913880",
+          "layout": "normal",
+          "setType": "commander"
+        }
       }
     ]
   },
@@ -5651,6 +6197,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Oath of Teferi",
+          "set": "Commander Masters",
+          "image": "https://cards.scryfall.io/normal/front/f/7/f7474f9e-a994-4ed7-83df-22edd8219e24.jpg?1783915413",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Hour of Promise",
+          "set": "Outlaws of Thunder Junction Commander",
+          "image": "https://cards.scryfall.io/normal/front/6/a/6a40ae96-60a7-465f-b6d9-87e1e952dcf0.jpg?1783911910",
+          "layout": "normal",
+          "setType": "commander"
+        }
       }
     ]
   },
@@ -5676,6 +6248,32 @@
           "name": "Temple of Deceit",
           "set": "Fallout",
           "image": "https://cards.scryfall.io/normal/front/5/4/5460711e-dd15-476c-922f-3f1cd582d3f6.jpg?1783912319",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Mind Twist",
+          "set": "Fourth Edition",
+          "image": "https://cards.scryfall.io/normal/front/b/b/bbb6765c-a052-46dc-a589-200b8ba8c99f.jpg?1783947842",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Psychosis Crawler",
+          "set": "Murders at Karlov Manor Commander",
+          "image": "https://cards.scryfall.io/normal/front/d/0/d0f42a19-c180-45b1-9f4c-787cf3a4a649.jpg?1783912973",
           "layout": "normal",
           "setType": "commander"
         }
@@ -5707,6 +6305,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Luminarch Ascension",
+          "set": "Masters 25",
+          "image": "https://cards.scryfall.io/normal/front/b/3/b3770d86-4496-4c06-aab1-2917cfec100e.jpg?1783935193",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Skyclave Apparition",
+          "set": "Secrets of Strixhaven Commander",
+          "image": "https://cards.scryfall.io/normal/front/e/6/e671de25-c47c-48a1-919b-6aa30dab142f.jpg?1783903800",
+          "layout": "normal",
+          "setType": "commander"
+        }
       }
     ]
   },
@@ -5734,6 +6358,32 @@
           "image": "https://cards.scryfall.io/normal/front/7/c/7c231437-8bec-42e0-9175-af74c752b119.jpg?1783907297",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Assemble the Legion",
+          "set": "Ravnica Remastered",
+          "image": "https://cards.scryfall.io/normal/front/1/0/10ce686a-eecd-4b32-a882-9a6ca3274ae6.jpg?1783913296",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Mob Rule",
+          "set": "Crimson Vow Commander",
+          "image": "https://cards.scryfall.io/normal/front/8/b/8b04c928-9ee5-4e39-962e-4686e25b5c33.jpg?1783924947",
+          "layout": "normal",
+          "setType": "commander"
         }
       }
     ]
@@ -5773,6 +6423,32 @@
           "image": "https://cards.scryfall.io/normal/front/a/d/ade32396-8841-4ba4-8852-d11146607f21.jpg?1783910846",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Birds of Paradise",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/4/9/492c2f9a-51e7-4e0f-9899-23bf43ea988b.jpg?1783903230",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Thundermaw Hellkite",
+          "set": "Iconic Masters",
+          "image": "https://cards.scryfall.io/normal/front/a/7/a75f6bb4-ab06-42ca-a0df-326d9a098a26.jpg?1783935524",
+          "layout": "normal",
+          "setType": "masters"
         }
       }
     ]
@@ -5818,6 +6494,32 @@
           "name": "Putrefy",
           "set": "Lorwyn Eclipsed Commander",
           "image": "https://cards.scryfall.io/normal/front/a/d/ad6ed9f1-2014-49e2-91c6-2b55c8d60cdc.jpg?1783904538",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Plague Wind",
+          "set": "Masters 25",
+          "image": "https://cards.scryfall.io/normal/front/7/2/72d21d0d-7de7-4f03-8663-002c9290512f.jpg?1783935158",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Phyrexian Plaguelord",
+          "set": "Commander Anthology",
+          "image": "https://cards.scryfall.io/normal/front/d/0/d0894a99-13e0-406c-8ca3-5552c64e3154.jpg?1783936286",
           "layout": "normal",
           "setType": "commander"
         }
@@ -5867,6 +6569,32 @@
           "image": "https://cards.scryfall.io/normal/front/1/3/134802b2-7c5c-4eda-a879-b29bc06faaed.jpg?1783940018",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Balance",
+          "set": "Eternal Masters",
+          "image": "https://cards.scryfall.io/normal/front/c/e/ce648aa3-098b-4af0-a433-fd290bc85904.jpg?1783937636",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Zedruu the Greathearted",
+          "set": "Commander 2016",
+          "image": "https://cards.scryfall.io/normal/front/e/9/e9ea2a6b-5aaf-4178-b945-f409fe83c41a.jpg?1783937042",
+          "layout": "normal",
+          "setType": "commander"
         }
       }
     ]
@@ -5918,6 +6646,32 @@
           "layout": "normal",
           "setType": "commander"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Time Warp",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/7/c/7c46dd99-8af8-4cf2-9f98-734f73d9c456.jpg?1783903014",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Inventors' Fair",
+          "set": "Kaladesh",
+          "image": "https://cards.scryfall.io/normal/front/2/7/275471e3-ded1-40ac-91ef-369dce5764d9.jpg?1783937144",
+          "layout": "normal",
+          "setType": "expansion"
+        }
       }
     ]
   },
@@ -5955,6 +6709,32 @@
           "layout": "normal",
           "setType": "core"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Huntmaster of the Fells // Ravager of the Fells",
+          "set": "Innistrad Remastered",
+          "image": "https://cards.scryfall.io/normal/front/b/3/b3819a11-2f3e-4304-a1b0-6abf893c89c5.jpg?1783908083",
+          "layout": "transform",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Arlinn Kord // Arlinn, Embraced by the Moon",
+          "set": "Innistrad Remastered",
+          "image": "https://cards.scryfall.io/normal/front/e/7/e72d7c11-2165-4c72-80f3-3c1a7b4b5572.jpg?1783908089",
+          "layout": "transform",
+          "setType": "masters"
+        }
       }
     ]
   },
@@ -5981,6 +6761,32 @@
           "name": "Cryptic Annelid",
           "set": "Time Spiral Remastered",
           "image": "https://cards.scryfall.io/normal/front/5/3/5377e2d9-a846-4533-aeaf-9144ca8765da.jpg?1783927851",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Worm Harvest",
+          "set": "Commander 2018",
+          "image": "https://cards.scryfall.io/normal/front/3/6/36b5c006-115f-441e-84d4-fbff390a2c00.jpg?1783934268",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Wurmcoil Engine",
+          "set": "Double Masters",
+          "image": "https://cards.scryfall.io/normal/front/5/d/5d275f04-cc60-4e3f-95cc-3d02bc916b82.jpg?1783930088",
           "layout": "normal",
           "setType": "masters"
         }
@@ -6031,6 +6837,32 @@
           "layout": "normal",
           "setType": "archenemy"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Sulfuric Vortex",
+          "set": "Dominaria Remastered",
+          "image": "https://cards.scryfall.io/normal/front/3/2/3253a624-50cc-4a8a-9b0c-9902aa53775f.jpg?1783918451",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Furnace of Rath",
+          "set": "Planechase",
+          "image": "https://cards.scryfall.io/normal/front/d/7/d7f0e720-3c32-4040-b663-7f99ad5bc810.jpg?1783942323",
+          "layout": "normal",
+          "setType": "planechase"
+        }
       }
     ]
   },
@@ -6080,6 +6912,32 @@
           "layout": "normal",
           "setType": "masters"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Blasphemous Act",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/7/d/7d4b1d44-126e-4987-9a9f-f0f9627a09cb.jpg?1783903234",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Inferno Titan",
+          "set": "The Hobbit Eternal",
+          "image": "https://cards.scryfall.io/normal/front/f/8/f839aadb-084e-4ddc-ba62-d654a695cc6b.jpg?1785497564",
+          "layout": "normal",
+          "setType": "eternal"
+        }
       }
     ]
   },
@@ -6127,6 +6985,32 @@
           "layout": "normal",
           "setType": "draft_innovation"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Witch's Oven",
+          "set": "Secret Lair Drop",
+          "image": "https://cards.scryfall.io/normal/front/1/5/1546013b-89d7-46b8-bfcb-9d150a50499f.jpg?1783909214",
+          "layout": "normal",
+          "setType": "box"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Gilded Goose",
+          "set": "Secrets of Strixhaven Commander",
+          "image": "https://cards.scryfall.io/normal/front/5/e/5ea59511-24b1-4925-9948-9d4c0d27d1c5.jpg?1783903766",
+          "layout": "normal",
+          "setType": "commander"
+        }
       }
     ]
   },
@@ -6163,6 +7047,32 @@
           "image": "https://cards.scryfall.io/normal/front/5/5/55d61383-b739-4422-a76c-d8cbca13c5b2.jpg?1783915711",
           "layout": "normal",
           "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Liberator, Urza's Battlethopter",
+          "set": "The Brothers' War",
+          "image": "https://cards.scryfall.io/normal/front/c/3/c31e6768-bcab-43c4-bfc1-76e961689ae9.jpg?1783920018",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Steel Overseer",
+          "set": "Edge of Eternities Commander",
+          "image": "https://cards.scryfall.io/normal/front/7/6/7601fbf2-916f-44b2-837a-201fd8304613.jpg?1783906018",
+          "layout": "normal",
+          "setType": "commander"
         }
       }
     ]
@@ -6211,6 +7121,32 @@
           "layout": "normal",
           "setType": "core"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Rakdos, Lord of Riots",
+          "set": "Duskmourn: House of Horror Commander",
+          "image": "https://cards.scryfall.io/normal/front/3/d/3d0d5a41-8251-437c-a4a0-3b712281ebb0.jpg?1783909592",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Hellrider",
+          "set": "Jumpstart",
+          "image": "https://cards.scryfall.io/normal/front/7/b/7bbfd905-8c71-4389-9174-6e84bcbcf05c.jpg?1783930388",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
       }
     ]
   },
@@ -6247,6 +7183,32 @@
           "image": "https://cards.scryfall.io/normal/front/6/7/6741ab27-9e1f-4aa5-96b9-b450eda7c5c2.jpg?1783927513",
           "layout": "normal",
           "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Memory Jar",
+          "set": "Urza's Legacy",
+          "image": "https://cards.scryfall.io/normal/front/a/1/a15d33d6-7213-4482-a1be-ac0a73644af6.jpg?1783946221",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Aether Vial",
+          "set": "Double Masters 2022",
+          "image": "https://cards.scryfall.io/normal/front/1/1/11e8d2fd-b132-4807-9410-8edeffa519ed.jpg?1783921794",
+          "layout": "normal",
+          "setType": "masters"
         }
       }
     ]
@@ -6286,6 +7248,32 @@
           "image": "https://cards.scryfall.io/normal/front/f/6/f6cde2c4-f53d-4b44-b83b-37b12e00c835.jpg?1783941182",
           "layout": "normal",
           "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Orator of Ojutai",
+          "set": "Friday Night Magic 2015",
+          "image": "https://cards.scryfall.io/normal/front/c/9/c9eb6441-c463-4b1e-a084-063f4a1301fe.jpg?1783938726",
+          "layout": "normal",
+          "setType": "promo"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Harmonious Archon",
+          "set": "Throne of Eldraine",
+          "image": "https://cards.scryfall.io/normal/front/c/7/c7093834-9627-4da2-9322-c03bfd5b3a71.jpg?1783932673",
+          "layout": "normal",
+          "setType": "expansion"
         }
       }
     ]
@@ -6334,6 +7322,32 @@
           "layout": "normal",
           "setType": "draft_innovation"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Eye of Ugin",
+          "set": "Modern Masters 2015",
+          "image": "https://cards.scryfall.io/normal/front/d/2/d2d5124b-4d73-4aa9-9331-88e03779ffad.jpg?1790606871",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Hunter's Insight",
+          "set": "Secret Lair Drop",
+          "image": "https://cards.scryfall.io/normal/front/f/6/f68090b1-77f0-49e7-8f2b-e78ce3cf8c86.jpg?1783903400",
+          "layout": "normal",
+          "setType": "box"
+        }
       }
     ]
   },
@@ -6381,6 +7395,32 @@
           "layout": "normal",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Sylvan Library",
+          "set": "Dominaria Remastered",
+          "image": "https://cards.scryfall.io/normal/front/6/a/6ada256f-2e55-4c1f-b4d3-d7b10b498956.jpg?1783918436",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Scroll Rack",
+          "set": "Commander Legends",
+          "image": "https://cards.scryfall.io/normal/front/d/f/dfaaa58d-89bb-4cb3-96a6-b480e6f6954e.jpg?1783928747",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
       }
     ]
   },
@@ -6408,6 +7448,32 @@
           "image": "https://cards.scryfall.io/normal/front/2/4/2436aa14-9200-4295-8041-b682cf3c4216.jpg?1783922662",
           "layout": "normal",
           "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Elspeth, Sun's Champion",
+          "set": "Reality Fracture Commander",
+          "image": "https://cards.scryfall.io/normal/front/a/9/a91d9163-c1f2-4eae-acab-5dabbc71d7d4.jpg?1789613307",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Jace, the Mind Sculptor",
+          "set": "Double Masters",
+          "image": "https://cards.scryfall.io/normal/front/c/8/c8817585-0d32-4d56-9142-0d29512e86a9.jpg?1783930196",
+          "layout": "normal",
+          "setType": "masters"
         }
       }
     ]
@@ -6456,6 +7522,32 @@
           "layout": "normal",
           "setType": "core"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Knight of the Reliquary",
+          "set": "Iconic Masters",
+          "image": "https://cards.scryfall.io/normal/front/2/0/205df311-a72d-40f1-b2ea-9b30274bc9bd.jpg?1783935511",
+          "layout": "normal",
+          "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Brimaz, King of Oreskos",
+          "set": "Foundations Jumpstart",
+          "image": "https://cards.scryfall.io/normal/front/f/2/f2fd4bf5-7ed6-4a90-b0ba-ba886342859a.jpg?1783908852",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
       }
     ]
   },
@@ -6503,6 +7595,32 @@
           "layout": "normal",
           "setType": "masters"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Baneslayer Angel",
+          "set": "Core Set 2021",
+          "image": "https://cards.scryfall.io/normal/front/4/b/4bd3014b-94bb-4a9f-92cf-239a2dcc7e97.jpg?1783930746",
+          "layout": "normal",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Lyra Dawnbringer",
+          "set": "Foundations",
+          "image": "https://cards.scryfall.io/normal/front/f/9/f9fa30b6-3a33-46fd-8b32-ac1cfa41500d.jpg?1787563101",
+          "layout": "normal",
+          "setType": "core"
+        }
       }
     ]
   },
@@ -6539,6 +7657,32 @@
           "image": "https://cards.scryfall.io/normal/front/0/f/0f28e081-7994-468d-8505-9981b90c001c.jpg?1783921847",
           "layout": "normal",
           "setType": "masters"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Feasting Troll King",
+          "set": "Throne of Eldraine",
+          "image": "https://cards.scryfall.io/normal/front/9/a/9a6bb435-1205-416a-a5a0-ca6d37b4dcb2.jpg?1783932612",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Hogaak, Arisen Necropolis",
+          "set": "Modern Horizons",
+          "image": "https://cards.scryfall.io/normal/front/0/0/0049e68d-0caf-474f-9523-dad343f1250a.jpg?1783933082",
+          "layout": "normal",
+          "setType": "draft_innovation"
         }
       }
     ]
@@ -6586,6 +7730,32 @@
           "image": "https://cards.scryfall.io/normal/front/5/4/548ff852-274d-4068-818d-58a883e74a5f.jpg?1783946975",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Mox Diamond",
+          "set": "Stronghold",
+          "image": "https://cards.scryfall.io/normal/front/2/8/28028830-83ed-45e2-b495-3b9ad9d3e988.jpg?1783946538",
+          "layout": "normal",
+          "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Coveted Jewel",
+          "set": "Marvel Super Heroes Commander",
+          "image": "https://cards.scryfall.io/normal/front/0/6/06a7ad3b-87d4-47f0-9450-facac00dfe97.jpg?1783903221",
+          "layout": "normal",
+          "setType": "commander"
         }
       }
     ]
@@ -6637,6 +7807,32 @@
           "layout": "normal",
           "setType": "masters"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Hornet Queen",
+          "set": "Duskmourn: House of Horror Commander",
+          "image": "https://cards.scryfall.io/normal/front/b/2/b2af9184-df81-413b-abcf-331c4471e6d4.jpg?1783909606",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Shell of the Last Kappa",
+          "set": "Champions of Kamigawa",
+          "image": "https://cards.scryfall.io/normal/front/4/d/4d80f3e7-c3f0-462f-8ae9-8b27a7c15fcd.jpg?1783944275",
+          "layout": "normal",
+          "setType": "expansion"
+        }
       }
     ]
   },
@@ -6673,6 +7869,32 @@
           "image": "https://cards.scryfall.io/normal/front/9/c/9c9ac1bc-cdf3-4fa6-8319-a7ea164e9e47.jpg?1783909083",
           "layout": "normal",
           "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Ragavan, Nimble Pilferer",
+          "set": "Modern Horizons 2",
+          "image": "https://cards.scryfall.io/normal/front/a/9/a9738cda-adb1-47fb-9f4c-ecd930228c4d.jpg?1791803835",
+          "layout": "normal",
+          "setType": "draft_innovation"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Marrow-Gnawer",
+          "set": "Champions of Kamigawa",
+          "image": "https://cards.scryfall.io/normal/front/7/2/72e4548b-c171-4f10-b896-af37543dcf0f.jpg?1783944312",
+          "layout": "normal",
+          "setType": "expansion"
         }
       }
     ]
@@ -6721,6 +7943,32 @@
           "layout": "normal",
           "setType": "core"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Arasta of the Endless Web",
+          "set": "Tarkir: Dragonstorm Commander",
+          "image": "https://cards.scryfall.io/normal/front/9/5/95a87b4e-f0ea-457c-9517-4acf313c4ca6.jpg?1783907053",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Hornet Queen",
+          "set": "Duskmourn: House of Horror Commander",
+          "image": "https://cards.scryfall.io/normal/front/b/2/b2af9184-df81-413b-abcf-331c4471e6d4.jpg?1783909606",
+          "layout": "normal",
+          "setType": "commander"
+        }
       }
     ]
   },
@@ -6768,6 +8016,32 @@
           "layout": "flip",
           "setType": "expansion"
         }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "mythic",
+        "text": null,
+        "card": {
+          "name": "Jace, Vryn's Prodigy // Jace, Telepath Unbound",
+          "set": "Magic Origins",
+          "image": "https://cards.scryfall.io/normal/front/0/2/02d6d693-f1f3-4317-bcc0-c21fa8490d38.jpg?1783938353",
+          "layout": "transform",
+          "setType": "core"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Mentor of the Meek",
+          "set": "The Hobbit Eternal",
+          "image": "https://cards.scryfall.io/normal/front/0/5/05b6a101-4d12-4f50-8f02-5c778e08b149.jpg?1785497406",
+          "layout": "normal",
+          "setType": "eternal"
+        }
       }
     ]
   },
@@ -6783,8 +8057,8 @@
     ],
     "pos": "proper noun",
     "definition": "ancient district of eastern Asia Minor chiefly in the valley of the upper Kızıl Irmak in modern Turkey.",
-    "example": "_____ is famous for the ancient temples and cave cities carved out of the sides of its rocky mountains. The 75 additional (unstudied) words can be found on the following pages. Please continue with the next text box. Words 226300 are selected from Merriam-Webster Unabridged There is no rule stating that you must proceed word-for-word from this list. You may skip a word if you sense that the word may present a problem at your bee. Pronouncer, please read the following to your spellers: “Spellers, we have reached the portion of the competition where we are moving into a different section of the list. The words leading up to now were studied as part of the School Spelling Bee Study List. The source for the remaining rounds will be Merriam-Webster Unabridged. Although the next section of words might sound less difficult, you have not had the opportunity to study this list of words prior to today’s competition.”",
-    "exampleFull": "Cappadocia is famous for the ancient temples and cave cities carved out of the sides of its rocky mountains. The 75 additional (unstudied) words can be found on the following pages. Please continue with the next text box. Words 226300 are selected from Merriam-Webster Unabridged There is no rule stating that you must proceed word-for-word from this list. You may skip a word if you sense that the word may present a problem at your bee. Pronouncer, please read the following to your spellers: “Spellers, we have reached the portion of the competition where we are moving into a different section of the list. The words leading up to now were studied as part of the School Spelling Bee Study List. The source for the remaining rounds will be Merriam-Webster Unabridged. Although the next section of words might sound less difficult, you have not had the opportunity to study this list of words prior to today’s competition.”",
+    "example": "_____ is famous for the ancient temples and cave cities carved out of the sides of its rocky mountains.",
+    "exampleFull": "Cappadocia is famous for the ancient temples and cave cities carved out of the sides of its rocky mountains.",
     "cards": [
       {
         "match": "theme",
@@ -6814,6 +8088,32 @@
           "image": "https://cards.scryfall.io/normal/front/6/9/69f317fc-f603-45b5-9208-545be4dcbf36.jpg?1783913717",
           "layout": "normal",
           "setType": "expansion"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Caves of Koilos",
+          "set": "Reality Fracture Commander",
+          "image": "https://cards.scryfall.io/normal/front/c/a/ca814c7c-9908-4727-b556-3f85bfd653ca.jpg?1789599896",
+          "layout": "normal",
+          "setType": "commander"
+        }
+      },
+      {
+        "match": "theme",
+        "bonus": true,
+        "rarity": "rare",
+        "text": null,
+        "card": {
+          "name": "Maze of Ith",
+          "set": "Dominaria Remastered",
+          "image": "https://cards.scryfall.io/normal/front/5/8/5889fde1-730d-43d0-aaa4-499784a80530.jpg?1783918402",
+          "layout": "normal",
+          "setType": "masters"
         }
       }
     ]
